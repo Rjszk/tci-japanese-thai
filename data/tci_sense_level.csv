@@ -1,0 +1,752 @@
+word_jp,reading_kana,romanization,daijirin_sense_no,semantic_category_ja,semantic_category_en,thai_translation,thai_reading_katakana,bunrui_code,bunrui_label
+白い,しろい,Shiroi,1,①色彩・外見,1. Color/Appearance,ขาว,しろい,3.13,様相
+白い,しろい,Shiroi,2,①色彩・外見,1. Color/Appearance,ว่างเปล่า,しろい,3.13,様相
+白い,しろい,Shiroi,3,⑥評価・優劣,6. Evaluation/Quality,บริสุทธิ์,しろい,3.10,真偽
+白い,しろい,Shiroi,4,①色彩・外見,1. Color/Appearance,สว่าง,しろい,3.13,様相
+白い,しろい,Shiroi,5,⑧性格・人間関係,8. Character/Relationship,ไม่มีประสบการณ์,しろい,3.34,人間活動
+白い,しろい,Shiroi,6,⑥評価・優劣,6. Evaluation/Quality,ชัดเจน,しろい,3.10,真偽
+黒い,くろい,Kuroi,1,①色彩・外見,1. Color/Appearance,ดำ,くろい,3.13,様相
+黒い,くろい,Kuroi,2,①色彩・外見,1. Color/Appearance,มืด,くろい,3.13,様相
+黒い,くろい,Kuroi,3,⑥評価・優劣,6. Evaluation/Quality,น่าสงสัย,くろい,3.10,真偽
+黒い,くろい,Kuroi,4,⑧性格・人間関係,8. Character/Relationship,น่าสงสัย,くろい,3.34,人間活動
+黒い,くろい,Kuroi,5,⑥評価・優劣,6. Evaluation/Quality,น่าสงสัย,くろい,3.10,真偽
+赤い,あかい,Akai,1,①色彩・外見,1. Color/Appearance,แดง,あかい,3.13,様相
+赤い,あかい,Akai,2,⑨その他,9. Other,ร้อน,あかい,3.13,様相
+青い,あおい,Aoi,1,①色彩・外見,1. Color/Appearance,น้ำเงิน,あおい,3.13,様相
+青い,あおい,Aoi,2,①色彩・外見,1. Color/Appearance,เขียว,あおい,3.13,様相
+青い,あおい,Aoi,3,⑥評価・優劣,6. Evaluation/Quality,ซีด,あおい,3.10,真偽
+黄色い,きいろい,Kiiroi,1,⑨複合形容詞,9. Compound Adjectives,เหลือง,きいろい,3.17,空間
+塩辛い,しおからい,Shiokarai,1,②感覚・知覚,2. Sensation/Perception,เค็ม,しおからい,3.51,物質
+酸っぱい,すっぱい,Suppai,1,②感覚・知覚,2. Sensation/Perception,เปรี้ยว,すっぱい,3.51,物質
+苦い,にがい,Nigai,1,②感覚・知覚,2. Sensation/Perception,ขม,にがい,3.51,物質
+苦い,にがい,Nigai,2,⑦感情・心理,7. Emotional States,ขมขื่น,にがい,3.30,心
+苦い,にがい,Nigai,3,⑦感情・心理,7. Emotional States,ขมขื่น,にがい,3.30,心
+渋い,しぶい,Shibui,1,②感覚・知覚,2. Sensation/Perception,ฝาด,しぶい,3.51,物質
+渋い,しぶい,Shibui,2,②感覚・知覚,2. Sensation/Perception,มีรสนิยม,しぶい,3.51,物質
+渋い,しぶい,Shibui,3,①色彩・外見,1. Color/Appearance,เงียบขรึม,しぶい,3.13,様相
+渋い,しぶい,Shibui,4,⑧性格・人間関係,8. Character/Relationship,ลำบาก,しぶい,3.34,人間活動
+甘い,あまい,Amai,1,②感覚・知覚,2. Sensation/Perception,หวาน,あまい,3.51,物質
+甘い,あまい,Amai,2,④時間・程度・量,4. Time/Degree/Quantity,ผ่อนปรน,あまい,3.19,量
+甘い,あまい,Amai,3,②感覚・知覚,2. Sensation/Perception,ไม่เข้มงวด,あまい,3.51,物質
+甘い,あまい,Amai,4,⑨その他,9. Other,ไม่ฉลาด,あまい,3.13,様相
+甘い,あまい,Amai,5,⑥評価・優劣,6. Evaluation/Quality,ไม่ฉลาด,あまい,3.10,真偽
+甘い,あまい,Amai,6,⑦感情・心理,7. Emotional States,ไม่ฉลาด,あまい,3.30,心
+甘い,あまい,Amai,7,③物理・空間,3. Physical/Spatial,ไม่ฉลาด,あまい,3.17,空間
+辛い,からい,Karai,1,③物理・空間,3. Physical/Spatial,เผ็ด,からい,3.17,空間
+辛い,からい,Karai,2,⑨その他,9. Other,ลำบาก,からい,3.13,様相
+辛い,からい,Karai,3,⑧性格・人間関係,8. Character/Relationship,เจ็บปวด,からい,3.34,人間活動
+辛い,からい,Karai,4,⑦感情・心理,7. Emotional States,ทารุณ,からい,3.30,心
+辛い,からい,Karai,5,⑥評価・優劣,6. Evaluation/Quality,ทารุณ,からい,3.10,真偽
+辛い,からい,Karai,6,⑦感情・心理,7. Emotional States,ทารุณ,からい,3.30,心
+香ばしい,こうばしい,Kobashii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,หอม,こうばしい,3.13,様相
+香ばしい,こうばしい,Kobashii,2,②感覚・知覚,2. Sensation/Perception,หอม,こうばしい,3.51,物質
+香ばしい,こうばしい,Kobashii,3,⑦感情・心理,7. Emotional States,หอม,こうばしい,3.30,心
+美味しい,おいしい,Oishii,1,②感覚・知覚,2. Sensation/Perception,อร่อย,おいしい,3.51,物質
+美味しい,おいしい,Oishii,2,⑥評価・優劣,6. Evaluation/Quality,อร่อย,おいしい,3.10,真偽
+濃い,こい,Koi,1,③物理・空間,3. Physical/Spatial,เข้มข้น,こい,3.17,空間
+濃い,こい,Koi,2,②感覚・知覚,2. Sensation/Perception,หนา,こい,3.51,物質
+濃い,こい,Koi,3,③物理・空間,3. Physical/Spatial,เข้ม,こい,3.17,空間
+濃い,こい,Koi,4,③物理・空間,3. Physical/Spatial,เข้ม,こい,3.17,空間
+濃い,こい,Koi,5,③物理・空間,3. Physical/Spatial,เข้ม,こい,3.17,空間
+濃い,こい,Koi,6,⑨その他,9. Other,เข้ม,こい,3.13,様相
+濃い,こい,Koi,7,③物理・空間,3. Physical/Spatial,เข้ม,こい,3.17,空間
+濃い,こい,Koi,8,⑦感情・心理,7. Emotional States,เข้ม,こい,3.30,心
+濃い,こい,Koi,9,⑥評価・優劣,6. Evaluation/Quality,เข้ม,こい,3.10,真偽
+濃い,こい,Koi,10,③物理・空間,3. Physical/Spatial,เข้ม,こい,3.17,空間
+濃い,こい,Koi,11,③物理・空間,3. Physical/Spatial,เข้ม,こい,3.17,空間
+薄い,うすい,Usui,1,④時間・程度・量,4. Time/Degree/Quantity,บาง,うすい,3.19,量
+薄い,うすい,Usui,2,①色彩・外見,1. Color/Appearance,จาง,うすい,3.13,様相
+薄い,うすい,Usui,3,④時間・程度・量,4. Time/Degree/Quantity,อ่อน,うすい,3.19,量
+薄い,うすい,Usui,4,③物理・空間,3. Physical/Spatial,อ่อน,うすい,3.17,空間
+薄い,うすい,Usui,5,③物理・空間,3. Physical/Spatial,อ่อน,うすい,3.17,空間
+薄い,うすい,Usui,6,③物理・空間,3. Physical/Spatial,อ่อน,うすい,3.17,空間
+薄い,うすい,Usui,7,④時間・程度・量,4. Time/Degree/Quantity,อ่อน,うすい,3.19,量
+薄い,うすい,Usui,8,③物理・空間,3. Physical/Spatial,อ่อน,うすい,3.17,空間
+薄い,うすい,Usui,9,④時間・程度・量,4. Time/Degree/Quantity,อ่อน,うすい,3.19,量
+薄い,うすい,Usui,10,⑥評価・優劣,6. Evaluation/Quality,อ่อน,うすい,3.10,真偽
+薄い,うすい,Usui,11,⑨その他,9. Other,อ่อน,うすい,3.13,様相
+重い,おもい,Omoi,1,③物理・空間,3. Physical/Spatial,หนัก,おもい,3.17,空間
+重い,おもい,Omoi,2,⑦感情・心理,7. Emotional States,ร้ายแรง,おもい,3.30,心
+重い,おもい,Omoi,3,③物理・空間,3. Physical/Spatial,หนักใจ,おもい,3.17,空間
+重い,おもい,Omoi,4,⑥評価・優劣,6. Evaluation/Quality,ช้า,おもい,3.10,真偽
+重い,おもい,Omoi,5,④時間・程度・量,4. Time/Degree/Quantity,ช้า,おもい,3.19,量
+重い,おもい,Omoi,6,⑦感情・心理,7. Emotional States,ช้า,おもい,3.30,心
+重い,おもい,Omoi,7,⑧性格・人間関係,8. Character/Relationship,ช้า,おもい,3.34,人間活動
+軽い,かるい,Karui,1,③物理・空間,3. Physical/Spatial,เบา,かるい,3.17,空間
+軽い,かるい,Karui,2,⑦感情・心理,7. Emotional States,ไม่สำคัญ,かるい,3.30,心
+軽い,かるい,Karui,3,⑧性格・人間関係,8. Character/Relationship,ไม่รุนแรง,かるい,3.34,人間活動
+軽い,かるい,Karui,4,⑥評価・優劣,6. Evaluation/Quality,สนุกสนาน,かるい,3.10,真偽
+軽い,かるい,Karui,5,④時間・程度・量,4. Time/Degree/Quantity,สนุกสนาน,かるい,3.19,量
+軽い,かるい,Karui,6,③物理・空間,3. Physical/Spatial,สนุกสนาน,かるい,3.17,空間
+軽い,かるい,Karui,7,⑦感情・心理,7. Emotional States,สนุกสนาน,かるい,3.30,心
+軽い,かるい,Karui,8,⑥評価・優劣,6. Evaluation/Quality,สนุกสนาน,かるい,3.10,真偽
+軽い,かるい,Karui,9,③物理・空間,3. Physical/Spatial,สนุกสนาน,かるい,3.17,空間
+軽い,かるい,Karui,10,⑥評価・優劣,6. Evaluation/Quality,สนุกสนาน,かるい,3.10,真偽
+高い,たかい,Takai,1,③物理・空間,3. Physical/Spatial,สูง,たかい,3.17,空間
+高い,たかい,Takai,2,③物理・空間,3. Physical/Spatial,แพง,たかい,3.17,空間
+高い,たかい,Takai,3,③物理・空間,3. Physical/Spatial,มีระดับ,たかい,3.17,空間
+高い,たかい,Takai,4,④時間・程度・量,4. Time/Degree/Quantity,มีระดับ,たかい,3.19,量
+高い,たかい,Takai,5,③物理・空間,3. Physical/Spatial,มีระดับ,たかい,3.17,空間
+高い,たかい,Takai,6,⑥評価・優劣,6. Evaluation/Quality,มีระดับ,たかい,3.10,真偽
+高い,たかい,Takai,7,②感覚・知覚,2. Sensation/Perception,มีระดับ,たかい,3.51,物質
+高い,たかい,Takai,8,⑥評価・優劣,6. Evaluation/Quality,มีระดับ,たかい,3.10,真偽
+高い,たかい,Takai,9,⑥評価・優劣,6. Evaluation/Quality,มีระดับ,たかい,3.10,真偽
+高い,たかい,Takai,10,⑥評価・優劣,6. Evaluation/Quality,มีระดับ,たかい,3.10,真偽
+高い,たかい,Takai,11,⑥評価・優劣,6. Evaluation/Quality,มีระดับ,たかい,3.10,真偽
+高い,たかい,Takai,12,④時間・程度・量,4. Time/Degree/Quantity,มีระดับ,たかい,3.19,量
+高い,たかい,Takai,13,③物理・空間,3. Physical/Spatial,มีระดับ,たかい,3.17,空間
+高い,たかい,Takai,14,③物理・空間,3. Physical/Spatial,มีระดับ,たかい,3.17,空間
+高い,たかい,Takai,15,⑧性格・人間関係,8. Character/Relationship,มีระดับ,たかい,3.34,人間活動
+低い,ひくい,Hikui,1,③物理・空間,3. Physical/Spatial,ต่ำ,ひくい,3.17,空間
+低い,ひくい,Hikui,2,③物理・空間,3. Physical/Spatial,ถ่อมตน,ひくい,3.17,空間
+低い,ひくい,Hikui,3,④時間・程度・量,4. Time/Degree/Quantity,ถ่อมตน,ひくい,3.19,量
+低い,ひくい,Hikui,4,⑨その他,9. Other,ถ่อมตน,ひくい,3.13,様相
+低い,ひくい,Hikui,5,⑨その他,9. Other,ถ่อมตน,ひくい,3.13,様相
+低い,ひくい,Hikui,6,⑥評価・優劣,6. Evaluation/Quality,ถ่อมตน,ひくい,3.10,真偽
+低い,ひくい,Hikui,7,⑥評価・優劣,6. Evaluation/Quality,ถ่อมตน,ひくい,3.10,真偽
+低い,ひくい,Hikui,8,⑨その他,9. Other,ถ่อมตน,ひくい,3.13,様相
+低い,ひくい,Hikui,9,④時間・程度・量,4. Time/Degree/Quantity,ถ่อมตน,ひくい,3.19,量
+低い,ひくい,Hikui,10,③物理・空間,3. Physical/Spatial,ถ่อมตน,ひくい,3.17,空間
+広い,ひろい,Hiroi,1,③物理・空間,3. Physical/Spatial,กว้าง,ひろい,3.17,空間
+広い,ひろい,Hiroi,2,③物理・空間,3. Physical/Spatial,กว้างขวาง,ひろい,3.17,空間
+広い,ひろい,Hiroi,3,⑨その他,9. Other,กว้างขวาง,ひろい,3.13,様相
+広い,ひろい,Hiroi,4,③物理・空間,3. Physical/Spatial,กว้างขวาง,ひろい,3.17,空間
+広い,ひろい,Hiroi,5,⑦感情・心理,7. Emotional States,กว้างขวาง,ひろい,3.30,心
+広い,ひろい,Hiroi,6,④時間・程度・量,4. Time/Degree/Quantity,กว้างขวาง,ひろい,3.19,量
+狭い,せまい,Semai,1,③物理・空間,3. Physical/Spatial,แคบ,せまい,3.17,空間
+狭い,せまい,Semai,2,③物理・空間,3. Physical/Spatial,คับแคบ,せまい,3.17,空間
+狭い,せまい,Semai,3,⑨その他,9. Other,คับแคบ,せまい,3.13,様相
+狭い,せまい,Semai,4,⑨その他,9. Other,คับแคบ,せまい,3.13,様相
+大きい,おおきい,Ookii,1,③物理・空間,3. Physical/Spatial,ใหญ่,おおきい,3.17,空間
+大きい,おおきい,Ookii,2,③物理・空間,3. Physical/Spatial,กว้างขวาง,おおきい,3.17,空間
+大きい,おおきい,Ookii,3,④時間・程度・量,4. Time/Degree/Quantity,มาก,おおきい,3.19,量
+大きい,おおきい,Ookii,4,④時間・程度・量,4. Time/Degree/Quantity,อาวุโส,おおきい,3.19,量
+大きい,おおきい,Ookii,5,④時間・程度・量,4. Time/Degree/Quantity,ดัง,おおきい,3.19,量
+大きい,おおきい,Ookii,6,④時間・程度・量,4. Time/Degree/Quantity,ใจกว้าง,おおきい,3.19,量
+大きい,おおきい,Ookii,7,④時間・程度・量,4. Time/Degree/Quantity,สำคัญ,おおきい,3.19,量
+大きい,おおきい,Ookii,8,④時間・程度・量,4. Time/Degree/Quantity,เกินจริง,おおきい,3.19,量
+大きい,おおきい,Ookii,9,⑧性格・人間関係,8. Character/Relationship,หยิ่ง,おおきい,3.34,人間活動
+大きい,おおきい,Ookii,10,④時間・程度・量,4. Time/Degree/Quantity,รุนแรง,おおきい,3.19,量
+小さい,ちいさい,Chiisai,1,③物理・空間,3. Physical/Spatial,เล็ก,ちいさい,3.17,空間
+小さい,ちいさい,Chiisai,2,⑨その他,9. Other,น้อย,ちいさい,3.13,様相
+小さい,ちいさい,Chiisai,3,④時間・程度・量,4. Time/Degree/Quantity,ไม่สำคัญ,ちいさい,3.19,量
+小さい,ちいさい,Chiisai,4,④時間・程度・量,4. Time/Degree/Quantity,ขี้อาย,ちいさい,3.19,量
+小さい,ちいさい,Chiisai,5,④時間・程度・量,4. Time/Degree/Quantity,ขี้อาย,ちいさい,3.19,量
+小さい,ちいさい,Chiisai,6,④時間・程度・量,4. Time/Degree/Quantity,ขี้อาย,ちいさい,3.19,量
+小さい,ちいさい,Chiisai,7,④時間・程度・量,4. Time/Degree/Quantity,ขี้อาย,ちいさい,3.19,量
+太い,ふとい,Futoi,1,③物理・空間,3. Physical/Spatial,อ้วน,ふとい,3.17,空間
+太い,ふとい,Futoi,2,③物理・空間,3. Physical/Spatial,หนา,ふとい,3.17,空間
+太い,ふとい,Futoi,3,④時間・程度・量,4. Time/Degree/Quantity,หยาบคาย,ふとい,3.19,量
+太い,ふとい,Futoi,4,⑨その他,9. Other,หยาบคาย,ふとい,3.13,様相
+太い,ふとい,Futoi,5,⑧性格・人間関係,8. Character/Relationship,หยาบคาย,ふとい,3.34,人間活動
+太い,ふとい,Futoi,6,⑨その他,9. Other,หยาบคาย,ふとい,3.13,様相
+細い,ほそい,Hosoi,1,③物理・空間,3. Physical/Spatial,เล็กน้อย,ほそい,3.17,空間
+長い,ながい,Nagai,1,③物理・空間,3. Physical/Spatial,ยาว,ながい,3.17,空間
+長い,ながい,Nagai,2,③物理・空間,3. Physical/Spatial,นาน,ながい,3.17,空間
+長い,ながい,Nagai,3,⑨その他,9. Other,นาน,ながい,3.13,様相
+短い,みじかい,Mijikai,1,③物理・空間,3. Physical/Spatial,สั้น,みじかい,3.17,空間
+短い,みじかい,Mijikai,2,③物理・空間,3. Physical/Spatial,สั้น,みじかい,3.17,空間
+短い,みじかい,Mijikai,3,⑨その他,9. Other,สั้น,みじかい,3.13,様相
+短い,みじかい,Mijikai,4,⑨その他,9. Other,สั้น,みじかい,3.13,様相
+短い,みじかい,Mijikai,5,③物理・空間,3. Physical/Spatial,สั้น,みじかい,3.17,空間
+短い,みじかい,Mijikai,6,⑨その他,9. Other,สั้น,みじかい,3.13,様相
+短い,みじかい,Mijikai,7,③物理・空間,3. Physical/Spatial,สั้น,みじかい,3.17,空間
+遠い,とおい,Tooi,1,③物理・空間,3. Physical/Spatial,ไกล,とおい,3.17,空間
+遠い,とおい,Tooi,2,③物理・空間,3. Physical/Spatial,ห่างเหิน,とおい,3.17,空間
+遠い,とおい,Tooi,3,⑨その他,9. Other,ห่างเหิน,とおい,3.13,様相
+遠い,とおい,Tooi,4,③物理・空間,3. Physical/Spatial,ห่างเหิน,とおい,3.17,空間
+遠い,とおい,Tooi,5,⑨その他,9. Other,ห่างเหิน,とおい,3.13,様相
+遠い,とおい,Tooi,6,⑨その他,9. Other,ห่างเหิน,とおい,3.13,様相
+遠い,とおい,Tooi,7,③物理・空間,3. Physical/Spatial,ห่างเหิน,とおい,3.17,空間
+遠い,とおい,Tooi,8,②感覚・知覚,2. Sensation/Perception,ห่างเหิน,とおい,3.51,物質
+近い,ちかい,Chikai,1,③物理・空間,3. Physical/Spatial,ใกล้,ちかい,3.17,空間
+近い,ちかい,Chikai,2,④時間・程度・量,4. Time/Degree/Quantity,ใกล้ชิด,ちかい,3.19,量
+近い,ちかい,Chikai,3,⑨その他,9. Other,ใกล้ชิด,ちかい,3.13,様相
+近い,ちかい,Chikai,4,⑨その他,9. Other,ใกล้ชิด,ちかい,3.13,様相
+近い,ちかい,Chikai,5,⑧性格・人間関係,8. Character/Relationship,ใกล้ชิด,ちかい,3.34,人間活動
+近い,ちかい,Chikai,6,⑨その他,9. Other,ใกล้ชิด,ちかい,3.13,様相
+近い,ちかい,Chikai,7,③物理・空間,3. Physical/Spatial,ใกล้ชิด,ちかい,3.17,空間
+厚い,あつい,Atsui_atsu,1,③物理・空間,3. Physical/Spatial,หนา,あつい,3.17,空間
+厚い,あつい,Atsui_atsu,2,③物理・空間,3. Physical/Spatial,ลึกซึ้ง,あつい,3.17,空間
+厚い,あつい,Atsui_atsu,3,④時間・程度・量,4. Time/Degree/Quantity,ลึกซึ้ง,あつい,3.19,量
+厚い,あつい,Atsui_atsu,4,③物理・空間,3. Physical/Spatial,ลึกซึ้ง,あつい,3.17,空間
+厚い,あつい,Atsui_atsu,5,⑨その他,9. Other,ลึกซึ้ง,あつい,3.13,様相
+厚い,あつい,Atsui_atsu,6,⑧性格・人間関係,8. Character/Relationship,ลึกซึ้ง,あつい,3.34,人間活動
+暑い,あつい,Atsui_hot_weather,1,⑤天気・自然,5. Weather/Nature,ร้อน,あつい,3.52,天地
+熱い,あつい,Atsui_hot_thing,1,③物理・空間,3. Physical/Spatial,ร้อน,あつい,3.17,空間
+熱い,あつい,Atsui_hot_thing,2,⑨その他,9. Other,ร้อนแรง,あつい,3.13,様相
+熱い,あつい,Atsui_hot_thing,3,⑨その他,9. Other,ร้อนแรง,あつい,3.13,様相
+熱い,あつい,Atsui_hot_thing,4,⑤天気・自然,5. Weather/Nature,ร้อนแรง,あつい,3.52,天地
+寒い,さむい,Samui,1,⑤天気・自然,5. Weather/Nature,หนาว,さむい,3.52,天地
+寒い,さむい,Samui,2,⑦感情・心理,7. Emotional States,หนาวสยอง,さむい,3.30,心
+寒い,さむい,Samui,3,⑦感情・心理,7. Emotional States,เย็นชา,さむい,3.30,心
+寒い,さむい,Samui,4,⑥評価・優劣,6. Evaluation/Quality,น่าอาย,さむい,3.10,真偽
+寒い,さむい,Samui,5,⑥評価・優劣,6. Evaluation/Quality,ยากจน,さむい,3.10,真偽
+寒い,さむい,Samui,6,⑨その他,9. Other,ยากจน,さむい,3.13,様相
+冷たい,つめたい,Tsumetai,1,⑤天気・自然,5. Weather/Nature,เย็น,つめたい,3.52,天地
+暖かい,あたたかい,Atatakai_weather,1,⑤天気・自然,5. Weather/Nature,อบอุ่น,あたたかい,3.52,天地
+暖かい,あたたかい,Atatakai_weather,2,⑨その他,9. Other,มีน้ำใจ,あたたかい,3.13,様相
+暖かい,あたたかい,Atatakai_weather,3,⑦感情・心理,7. Emotional States,มีน้ำใจ,あたたかい,3.30,心
+温かい,あたたかい,Atatakai_thing,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,อบอุ่น,あたたかい,3.13,様相
+涼しい,すずしい,Suzushii,1,①色彩・外見,1. Color/Appearance,เย็นสบาย,すずしい,3.13,様相
+涼しい,すずしい,Suzushii,2,⑨その他,9. Other,ฉลาดแกมโกง,すずしい,3.13,様相
+涼しい,すずしい,Suzushii,3,①色彩・外見,1. Color/Appearance,ฉลาดแกมโกง,すずしい,3.13,様相
+涼しい,すずしい,Suzushii,4,⑨その他,9. Other,ฉลาดแกมโกง,すずしい,3.13,様相
+涼しい,すずしい,Suzushii,5,⑥評価・優劣,6. Evaluation/Quality,ฉลาดแกมโกง,すずしい,3.10,真偽
+涼しい,すずしい,Suzushii,6,⑨その他,9. Other,ฉลาดแกมโกง,すずしい,3.13,様相
+涼しい,すずしい,Suzushii,7,⑤天気・自然,5. Weather/Nature,ฉลาดแกมโกง,すずしい,3.52,天地
+明るい,あかるい,Akarui,1,⑩難易・危険・状態,10. Difficulty/Risk/State,สว่าง,あかるい,3.13,様相
+明るい,あかるい,Akarui,2,③物理・空間,3. Physical/Spatial,ร่าเริง,あかるい,3.17,空間
+明るい,あかるい,Akarui,3,⑧性格・人間関係,8. Character/Relationship,เปิดเผย,あかるい,3.34,人間活動
+明るい,あかるい,Akarui,4,⑨その他,9. Other,คุ้นเคย,あかるい,3.13,様相
+明るい,あかるい,Akarui,5,⑨その他,9. Other,คุ้นเคย,あかるい,3.13,様相
+明るい,あかるい,Akarui,6,③物理・空間,3. Physical/Spatial,คุ้นเคย,あかるい,3.17,空間
+暗い,くらい,Kurai,1,④時間・程度・量,4. Time/Degree/Quantity,มืด,くらい,3.19,量
+暗い,くらい,Kurai,2,①色彩・外見,1. Color/Appearance,หดหู่,くらい,3.13,様相
+暗い,くらい,Kurai,3,⑦感情・心理,7. Emotional States,ไม่รู้,くらい,3.30,心
+暗い,くらい,Kurai,4,⑥評価・優劣,6. Evaluation/Quality,ไม่รู้,くらい,3.10,真偽
+暗い,くらい,Kurai,5,⑨その他,9. Other,ไม่รู้,くらい,3.13,様相
+暗い,くらい,Kurai,6,⑨その他,9. Other,ไม่รู้,くらい,3.13,様相
+暗い,くらい,Kurai,7,⑨その他,9. Other,ไม่รู้,くらい,3.13,様相
+暗い,くらい,Kurai,8,⑨その他,9. Other,ไม่รู้,くらい,3.13,様相
+早い,はやい,Hayai_early,1,③物理・空間,3. Physical/Spatial,เร็ว,はやい,3.17,空間
+早い,はやい,Hayai_early,2,⑨その他,9. Other,เช้า,はやい,3.13,様相
+早い,はやい,Hayai_early,3,⑨その他,9. Other,เช้า,はやい,3.13,様相
+早い,はやい,Hayai_early,4,③物理・空間,3. Physical/Spatial,เช้า,はやい,3.17,空間
+早い,はやい,Hayai_early,5,⑨その他,9. Other,เช้า,はやい,3.13,様相
+早い,はやい,Hayai_early,6,⑨その他,9. Other,เช้า,はやい,3.13,様相
+速い,はやい,Hayai_fast,1,③物理・空間,3. Physical/Spatial,เร็ว,はやい,3.17,空間
+速い,はやい,Hayai_fast,2,⑨その他,9. Other,เร็ว,はやい,3.13,様相
+速い,はやい,Hayai_fast,3,⑨その他,9. Other,เร็ว,はやい,3.13,様相
+速い,はやい,Hayai_fast,4,③物理・空間,3. Physical/Spatial,เร็ว,はやい,3.17,空間
+速い,はやい,Hayai_fast,5,⑨その他,9. Other,เร็ว,はやい,3.13,様相
+速い,はやい,Hayai_fast,6,⑨その他,9. Other,เร็ว,はやい,3.13,様相
+遅い,おそい,Osoi,1,⑩難易・危険・状態,10. Difficulty/Risk/State,ช้า,おそい,3.13,様相
+遅い,おそい,Osoi,2,⑨その他,9. Other,สาย,おそい,3.13,様相
+遅い,おそい,Osoi,3,③物理・空間,3. Physical/Spatial,สาย,おそい,3.17,空間
+遅い,おそい,Osoi,4,⑨その他,9. Other,สาย,おそい,3.13,様相
+強い,つよい,Tsuyoi,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,แข็งแกร่ง,つよい,3.13,様相
+強い,つよい,Tsuyoi,2,⑨その他,9. Other,รุนแรง,つよい,3.13,様相
+強い,つよい,Tsuyoi,3,⑨その他,9. Other,เก่ง,つよい,3.13,様相
+強い,つよい,Tsuyoi,4,⑨その他,9. Other,ทน,つよい,3.13,様相
+強い,つよい,Tsuyoi,5,⑨その他,9. Other,ทน,つよい,3.13,様相
+強い,つよい,Tsuyoi,6,⑨その他,9. Other,ทน,つよい,3.13,様相
+弱い,よわい,Yowai,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,อ่อนแอ,よわい,3.13,様相
+弱い,よわい,Yowai,2,⑦感情・心理,7. Emotional States,อ่อนน้อม,よわい,3.30,心
+弱い,よわい,Yowai,3,⑨その他,9. Other,น้อย,よわい,3.13,様相
+弱い,よわい,Yowai,4,⑨その他,9. Other,น้อย,よわい,3.13,様相
+弱い,よわい,Yowai,5,⑦感情・心理,7. Emotional States,น้อย,よわい,3.30,心
+弱い,よわい,Yowai,6,⑨その他,9. Other,น้อย,よわい,3.13,様相
+弱い,よわい,Yowai,7,⑨その他,9. Other,น้อย,よわい,3.13,様相
+弱い,よわい,Yowai,8,④時間・程度・量,4. Time/Degree/Quantity,น้อย,よわい,3.19,量
+硬い,かたい,Katai,1,⑩難易・危険・状態,10. Difficulty/Risk/State,แข็ง,かたい,3.13,様相
+硬い,かたい,Katai,2,⑨その他,9. Other,เคร่งครัด,かたい,3.13,様相
+柔らかい,やわらかい,Yawarakai,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,นุ่ม,やわらかい,3.13,様相
+柔らかい,やわらかい,Yawarakai,2,⑨その他,9. Other,อ่อนนุ่ม,やわらかい,3.13,様相
+柔らかい,やわらかい,Yawarakai,3,⑨その他,9. Other,ยืดหยุ่น,やわらかい,3.13,様相
+鋭い,するどい,Surudoi,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,คม,するどい,3.13,様相
+鋭い,するどい,Surudoi,2,⑨その他,9. Other,เฉียบแหลม,するどい,3.13,様相
+鋭い,するどい,Surudoi,3,⑨その他,9. Other,รุนแรง,するどい,3.13,様相
+鈍い,にぶい,Nibui,1,⑥評価・優劣,6. Evaluation/Quality,ทื่อ,にぶい,3.10,真偽
+鈍い,にぶい,Nibui,2,⑨その他,9. Other,ช้า,にぶい,3.13,様相
+鈍い,にぶい,Nibui,3,⑨その他,9. Other,ไม่ไว,にぶい,3.13,様相
+鈍い,にぶい,Nibui,4,⑨その他,9. Other,ไม่ไว,にぶい,3.13,様相
+鈍い,にぶい,Nibui,5,⑨その他,9. Other,ไม่ไว,にぶい,3.13,様相
+汚い,きたない,Kitanai,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,สกปรก,きたない,3.13,様相
+汚い,きたない,Kitanai,2,⑨その他,9. Other,ไม่สะอาด,きたない,3.13,様相
+汚い,きたない,Kitanai,3,⑨その他,9. Other,น่าเกลียด,きたない,3.13,様相
+汚い,きたない,Kitanai,4,③物理・空間,3. Physical/Spatial,ต่ำ,きたない,3.17,空間
+汚い,きたない,Kitanai,5,①色彩・外見,1. Color/Appearance,ต่ำ,きたない,3.13,様相
+汚い,きたない,Kitanai,6,⑨その他,9. Other,ต่ำ,きたない,3.13,様相
+正しい,ただしい,Tadashii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,ถูกต้อง,ただしい,3.13,様相
+正しい,ただしい,Tadashii,2,⑨その他,9. Other,เหมาะสม,ただしい,3.13,様相
+正しい,ただしい,Tadashii,3,⑨その他,9. Other,ซื่อสัตย์,ただしい,3.13,様相
+正しい,ただしい,Tadashii,4,⑨その他,9. Other,ซื่อสัตย์,ただしい,3.13,様相
+正しい,ただしい,Tadashii,5,⑨その他,9. Other,ซื่อสัตย์,ただしい,3.13,様相
+正しい,ただしい,Tadashii,6,①色彩・外見,1. Color/Appearance,ซื่อสัตย์,ただしい,3.13,様相
+新しい,あたらしい,Atarashii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,ใหม่,あたらしい,3.13,様相
+新しい,あたらしい,Atarashii,2,⑨その他,9. Other,สด,あたらしい,3.13,様相
+新しい,あたらしい,Atarashii,3,⑨その他,9. Other,สด,あたらしい,3.13,様相
+新しい,あたらしい,Atarashii,4,⑨その他,9. Other,สด,あたらしい,3.13,様相
+古い,ふるい,Furui,1,③物理・空間,3. Physical/Spatial,เก่า,ふるい,3.17,空間
+古い,ふるい,Furui,2,⑨その他,9. Other,โบราณ,ふるい,3.13,様相
+古い,ふるい,Furui,3,③物理・空間,3. Physical/Spatial,โบราณ,ふるい,3.17,空間
+古い,ふるい,Furui,4,⑨その他,9. Other,โบราณ,ふるい,3.13,様相
+古い,ふるい,Furui,5,⑨その他,9. Other,โบราณ,ふるい,3.13,様相
+良い,よい,Yoi,1,③物理・空間,3. Physical/Spatial,ดี,よい,3.17,空間
+悪い,わるい,Warui,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,ไม่ดี,わるい,3.13,様相
+悪い,わるい,Warui,2,⑨その他,9. Other,เลว,わるい,3.13,様相
+悪い,わるい,Warui,3,①色彩・外見,1. Color/Appearance,ผิด,わるい,3.13,様相
+悪い,わるい,Warui,4,⑥評価・優劣,6. Evaluation/Quality,น่าเกลียด,わるい,3.10,真偽
+悪い,わるい,Warui,5,③物理・空間,3. Physical/Spatial,ผิดปกติ,わるい,3.17,空間
+悪い,わるい,Warui,6,⑨その他,9. Other,ผิดปกติ,わるい,3.13,様相
+悪い,わるい,Warui,7,⑨その他,9. Other,ผิดปกติ,わるい,3.13,様相
+悪い,わるい,Warui,8,⑧性格・人間関係,8. Character/Relationship,ผิดปกติ,わるい,3.34,人間活動
+悪い,わるい,Warui,9,⑨その他,9. Other,ผิดปกติ,わるい,3.13,様相
+悪い,わるい,Warui,10,⑨その他,9. Other,ผิดปกติ,わるい,3.13,様相
+悪い,わるい,Warui,11,⑨その他,9. Other,ผิดปกติ,わるい,3.13,様相
+悪い,わるい,Warui,12,⑨その他,9. Other,ผิดปกติ,わるい,3.13,様相
+悪い,わるい,Warui,13,⑨その他,9. Other,ผิดปกติ,わるい,3.13,様相
+悪い,わるい,Warui,14,⑨その他,9. Other,ผิดปกติ,わるい,3.13,様相
+悪い,わるい,Warui,15,⑨その他,9. Other,ผิดปกติ,わるい,3.13,様相
+危ない,あぶない,Abunai,1,⑩難易・危険・状態,10. Difficulty/Risk/State,อันตราย,あぶない,3.13,様相
+危ない,あぶない,Abunai,2,⑨その他,9. Other,ไม่มั่นคง,あぶない,3.13,様相
+危ない,あぶない,Abunai,3,⑥評価・優劣,6. Evaluation/Quality,น่ากังวล,あぶない,3.10,真偽
+危ない,あぶない,Abunai,4,⑧性格・人間関係,8. Character/Relationship,น่ากังวล,あぶない,3.34,人間活動
+易しい,やさしい,Yasashii_easy,1,⑥評価・優劣,6. Evaluation/Quality,ง่าย,やさしい,3.10,真偽
+易しい,やさしい,Yasashii_easy,2,⑨その他,9. Other,ง่าย,やさしい,3.13,様相
+易しい,やさしい,Yasashii_easy,3,⑨その他,9. Other,ง่าย,やさしい,3.13,様相
+優しい,やさしい,Yasashii_kind,1,⑥評価・優劣,6. Evaluation/Quality,ใจดี,やさしい,3.10,真偽
+優しい,やさしい,Yasashii_kind,2,⑤天気・自然,5. Weather/Nature,อ่อนโยน,やさしい,3.52,天地
+優しい,やさしい,Yasashii_kind,3,①色彩・外見,1. Color/Appearance,อ่อนโยน,やさしい,3.13,様相
+優しい,やさしい,Yasashii_kind,4,⑦感情・心理,7. Emotional States,อ่อนโยน,やさしい,3.30,心
+優しい,やさしい,Yasashii_kind,5,⑨その他,9. Other,อ่อนโยน,やさしい,3.13,様相
+優しい,やさしい,Yasashii_kind,6,⑨その他,9. Other,อ่อนโยน,やさしい,3.13,様相
+難しい,むずかしい,Muzukashii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,ยาก,むずかしい,3.13,様相
+難しい,むずかしい,Muzukashii,2,⑨その他,9. Other,ซับซ้อน,むずかしい,3.13,様相
+難しい,むずかしい,Muzukashii,3,⑨その他,9. Other,จริงจัง,むずかしい,3.13,様相
+難しい,むずかしい,Muzukashii,4,⑨その他,9. Other,จริงจัง,むずかしい,3.13,様相
+難しい,むずかしい,Muzukashii,5,⑨その他,9. Other,จริงจัง,むずかしい,3.13,様相
+難しい,むずかしい,Muzukashii,6,⑥評価・優劣,6. Evaluation/Quality,จริงจัง,むずかしい,3.10,真偽
+難しい,むずかしい,Muzukashii,7,⑨その他,9. Other,จริงจัง,むずかしい,3.13,様相
+難しい,むずかしい,Muzukashii,8,⑦感情・心理,7. Emotional States,จริงจัง,むずかしい,3.30,心
+難しい,むずかしい,Muzukashii,9,⑥評価・優劣,6. Evaluation/Quality,จริงจัง,むずかしい,3.10,真偽
+難しい,むずかしい,Muzukashii,10,⑨その他,9. Other,จริงจัง,むずかしい,3.13,様相
+忙しい,いそがしい,Isogashii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,ยุ่ง,いそがしい,3.13,様相
+忙しい,いそがしい,Isogashii,2,⑨その他,9. Other,วุ่นวาย,いそがしい,3.13,様相
+懐かしい,なつかしい,Natsukashii,1,⑦感情・心理,7. Emotional States,คิดถึง,なつかしい,3.30,心
+懐かしい,なつかしい,Natsukashii,2,⑨その他,9. Other,ชวนนึกถึงอดีต,なつかしい,3.13,様相
+懐かしい,なつかしい,Natsukashii,3,⑨その他,9. Other,ชวนนึกถึงอดีต,なつかしい,3.13,様相
+懐かしい,なつかしい,Natsukashii,4,⑦感情・心理,7. Emotional States,ชวนนึกถึงอดีต,なつかしい,3.30,心
+美しい,うつくしい,Utsukushii,1,②感覚・知覚,2. Sensation/Perception,สวยงาม,うつくしい,3.51,物質
+美しい,うつくしい,Utsukushii,2,③物理・空間,3. Physical/Spatial,งดงาม,うつくしい,3.17,空間
+美しい,うつくしい,Utsukushii,3,⑦感情・心理,7. Emotional States,รัก,うつくしい,3.30,心
+美しい,うつくしい,Utsukushii,4,⑨その他,9. Other,สวยสดงดงาม,うつくしい,3.13,様相
+美しい,うつくしい,Utsukushii,5,①色彩・外見,1. Color/Appearance,คดีงาม,うつくしい,3.13,様相
+美しい,うつくしい,Utsukushii,6,③物理・空間,3. Physical/Spatial,คดีงาม,うつくしい,3.17,空間
+美しい,うつくしい,Utsukushii,7,①色彩・外見,1. Color/Appearance,คดีงาม,うつくしい,3.13,様相
+美しい,うつくしい,Utsukushii,8,⑨その他,9. Other,คดีงาม,うつくしい,3.13,様相
+楽しい,たのしい,Tanoshii,1,⑦感情・心理,7. Emotional States,มีความสุข,たのしい,3.30,心
+楽しい,たのしい,Tanoshii,2,⑨その他,9. Other,สนุกสนาน,たのしい,3.13,様相
+楽しい,たのしい,Tanoshii,3,⑨その他,9. Other,สนุกสนาน,たのしい,3.13,様相
+嬉しい,うれしい,Ureshii,1,⑥評価・優劣,6. Evaluation/Quality,ดีใจ,うれしい,3.10,真偽
+嬉しい,うれしい,Ureshii,2,⑦感情・心理,7. Emotional States,ยินดี,うれしい,3.30,心
+面白い,おもしろい,Omoshiroi,1,⑦感情・心理,7. Emotional States,น่าสนใจ,おもしろい,3.30,心
+面白い,おもしろい,Omoshiroi,2,③物理・空間,3. Physical/Spatial,ตลก,おもしろい,3.17,空間
+面白い,おもしろい,Omoshiroi,3,⑨その他,9. Other,แปลก,おもしろい,3.13,様相
+面白い,おもしろい,Omoshiroi,4,⑥評価・優劣,6. Evaluation/Quality,แปลก,おもしろい,3.10,真偽
+面白い,おもしろい,Omoshiroi,5,⑦感情・心理,7. Emotional States,แปลก,おもしろい,3.30,心
+面白い,おもしろい,Omoshiroi,6,③物理・空間,3. Physical/Spatial,แปลก,おもしろい,3.17,空間
+悲しい,かなしい,Kanashii,1,⑦感情・心理,7. Emotional States,เศร้า,かなしい,3.30,心
+悲しい,かなしい,Kanashii,2,③物理・空間,3. Physical/Spatial,เศร้าโศก,かなしい,3.17,空間
+悲しい,かなしい,Kanashii,3,⑨その他,9. Other,เศร้าโศก,かなしい,3.13,様相
+悲しい,かなしい,Kanashii,4,⑨その他,9. Other,เศร้าโศก,かなしい,3.13,様相
+悲しい,かなしい,Kanashii,5,⑨その他,9. Other,เศร้าโศก,かなしい,3.13,様相
+恥ずかしい,はずかしい,Hazukashii,1,①色彩・外見,1. Color/Appearance,อาย,はずかしい,3.13,様相
+恥ずかしい,はずかしい,Hazukashii,2,⑦感情・心理,7. Emotional States,น่าอาย,はずかしい,3.30,心
+恥ずかしい,はずかしい,Hazukashii,3,⑦感情・心理,7. Emotional States,น่าอาย,はずかしい,3.30,心
+誇らしい,ほこらしい,Hokorashii,1,⑨複合形容詞,9. Compound Adjectives,ภาคภูมิใจ,ほこらしい,3.17,空間
+恐ろしい,おそろしい,Osoroshii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,น่ากลัว,おそろしい,3.13,様相
+恐ろしい,おそろしい,Osoroshii,2,⑨その他,9. Other,รุนแรง,おそろしい,3.13,様相
+恐ろしい,おそろしい,Osoroshii,3,⑨その他,9. Other,รุนแรง,おそろしい,3.13,様相
+恐ろしい,おそろしい,Osoroshii,4,⑨その他,9. Other,รุนแรง,おそろしい,3.13,様相
+寂しい,さびしい,Sabishii,1,⑦感情・心理,7. Emotional States,เหงา,さびしい,3.30,心
+寂しい,さびしい,Sabishii,2,③物理・空間,3. Physical/Spatial,เปล่าเปลี่ยว,さびしい,3.17,空間
+寂しい,さびしい,Sabishii,3,③物理・空間,3. Physical/Spatial,เปล่าเปลี่ยว,さびしい,3.17,空間
+愛おしい,いとおしい,Itooshii,1,⑦感情・心理,7. Emotional States,รัก,いとおしい,3.30,心
+愛おしい,いとおしい,Itooshii,2,⑨その他,9. Other,น่าเอ็นดู,いとおしい,3.13,様相
+愛おしい,いとおしい,Itooshii,3,⑨その他,9. Other,น่าเอ็นดู,いとおしい,3.13,様相
+勇ましい,いさましい,Isamashii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,กล้าหาญ,いさましい,3.13,様相
+勇ましい,いさましい,Isamashii,2,④時間・程度・量,4. Time/Degree/Quantity,น่าตื่นเต้น,いさましい,3.19,量
+勇ましい,いさましい,Isamashii,3,⑨その他,9. Other,น่าตื่นเต้น,いさましい,3.13,様相
+勇ましい,いさましい,Isamashii,4,⑨その他,9. Other,น่าตื่นเต้น,いさましい,3.13,様相
+逞しい,たくましい,Takumashii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,แข็งแกร่ง,たくましい,3.13,様相
+逞しい,たくましい,Takumashii,2,⑨その他,9. Other,อดทน,たくましい,3.13,様相
+逞しい,たくましい,Takumashii,3,③物理・空間,3. Physical/Spatial,อดทน,たくましい,3.17,空間
+逞しい,たくましい,Takumashii,4,⑨その他,9. Other,อดทน,たくましい,3.13,様相
+厳しい,きびしい,Kibishii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,เข้มงวด,きびしい,3.13,様相
+厳しい,きびしい,Kibishii,2,⑨その他,9. Other,รุนแรง,きびしい,3.13,様相
+厳しい,きびしい,Kibishii,3,⑨その他,9. Other,ยากลำบาก,きびしい,3.13,様相
+厳しい,きびしい,Kibishii,4,⑨その他,9. Other,ยากลำบาก,きびしい,3.13,様相
+厳しい,きびしい,Kibishii,5,③物理・空間,3. Physical/Spatial,ยากลำบาก,きびしい,3.17,空間
+厳しい,きびしい,Kibishii,6,⑥評価・優劣,6. Evaluation/Quality,ยากลำบาก,きびしい,3.10,真偽
+激しい,はげしい,Hageshii,1,④時間・程度・量,4. Time/Degree/Quantity,รุนแรง,はげしい,3.19,量
+激しい,はげしい,Hageshii,2,⑨その他,9. Other,ดุเดือด,はげしい,3.13,様相
+激しい,はげしい,Hageshii,3,④時間・程度・量,4. Time/Degree/Quantity,ดุเดือด,はげしい,3.19,量
+激しい,はげしい,Hageshii,4,⑨その他,9. Other,ดุเดือด,はげしい,3.13,様相
+凄まじい,すさまじい,Susamajii,1,⑦感情・心理,7. Emotional States,น่าสะพรึง,すさまじい,3.30,心
+凄まじい,すさまじい,Susamajii,2,⑨その他,9. Other,รุนแรงมาก,すさまじい,3.13,様相
+凄まじい,すさまじい,Susamajii,3,⑨その他,9. Other,รุนแรงมาก,すさまじい,3.13,様相
+凄まじい,すさまじい,Susamajii,4,⑨その他,9. Other,รุนแรงมาก,すさまじい,3.13,様相
+凄まじい,すさまじい,Susamajii,5,⑦感情・心理,7. Emotional States,รุนแรงมาก,すさまじい,3.30,心
+夥しい,おびただしい,Obitatadashii,1,④時間・程度・量,4. Time/Degree/Quantity,มากมาย,おびただしい,3.19,量
+夥しい,おびただしい,Obitatadashii,2,④時間・程度・量,4. Time/Degree/Quantity,มากมาย,おびただしい,3.19,量
+夥しい,おびただしい,Obitatadashii,3,④時間・程度・量,4. Time/Degree/Quantity,มากมาย,おびただしい,3.19,量
+眩しい,まぶしい,Mabushii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,จ้า,まぶしい,3.13,様相
+眩しい,まぶしい,Mabushii,2,①色彩・外見,1. Color/Appearance,สุกใส,まぶしい,3.13,様相
+卑しい,いやしい,Iyashii,1,⑨複合形容詞,9. Compound Adjectives,น่าดูถูก,いやしい,3.17,空間
+卑しい,いやしい,Iyashii,2,⑥評価・優劣,6. Evaluation/Quality,อยากได้,いやしい,3.10,真偽
+卑しい,いやしい,Iyashii,3,⑨その他,9. Other,ต่ำ,いやしい,3.13,様相
+卑しい,いやしい,Iyashii,4,⑨その他,9. Other,ต่ำ,いやしい,3.13,様相
+卑しい,いやしい,Iyashii,5,⑨その他,9. Other,ต่ำ,いやしい,3.13,様相
+凄い,すごい,Sugoi,1,⑥評価・優劣,6. Evaluation/Quality,น่าทึ่ง,すごい,3.10,真偽
+凄い,すごい,Sugoi,2,⑨その他,9. Other,รุนแรง,すごい,3.13,様相
+凄い,すごい,Sugoi,3,⑦感情・心理,7. Emotional States,น่ากลัว,すごい,3.30,心
+凄い,すごい,Sugoi,4,④時間・程度・量,4. Time/Degree/Quantity,น่ากลัว,すごい,3.19,量
+凄い,すごい,Sugoi,5,⑦感情・心理,7. Emotional States,น่ากลัว,すごい,3.30,心
+凄い,すごい,Sugoi,6,⑦感情・心理,7. Emotional States,น่ากลัว,すごい,3.30,心
+素晴らしい,すばらしい,Subarashii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,ยอดเยี่ยม,すばらしい,3.13,様相
+素晴らしい,すばらしい,Subarashii,2,④時間・程度・量,4. Time/Degree/Quantity,วิเศษ,すばらしい,3.19,量
+素晴らしい,すばらしい,Subarashii,3,⑥評価・優劣,6. Evaluation/Quality,วิเศษ,すばらしい,3.10,真偽
+素晴らしい,すばらしい,Subarashii,4,⑨その他,9. Other,วิเศษ,すばらしい,3.13,様相
+惜しい,おしい,Oshii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,น่าเสียดาย,おしい,3.13,様相
+惜しい,おしい,Oshii,2,⑨その他,9. Other,เสียดาย,おしい,3.13,様相
+惜しい,おしい,Oshii,3,⑨その他,9. Other,เสียดาย,おしい,3.13,様相
+惜しい,おしい,Oshii,4,⑦感情・心理,7. Emotional States,เสียดาย,おしい,3.30,心
+怪しい,あやしい,Ayashii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,น่าสงสัย,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,2,⑨その他,9. Other,แปลก,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,3,⑦感情・心理,7. Emotional States,เก่ง,あやしい,3.30,心
+怪しい,あやしい,Ayashii,4,⑨その他,9. Other,เก่ง,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,5,⑥評価・優劣,6. Evaluation/Quality,เก่ง,あやしい,3.10,真偽
+怪しい,あやしい,Ayashii,6,⑨その他,9. Other,เก่ง,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,7,⑥評価・優劣,6. Evaluation/Quality,เก่ง,あやしい,3.10,真偽
+怪しい,あやしい,Ayashii,8,⑨その他,9. Other,เก่ง,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,9,⑨その他,9. Other,เก่ง,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,10,⑨その他,9. Other,เก่ง,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,11,⑨その他,9. Other,เก่ง,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,12,⑨その他,9. Other,เก่ง,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,13,⑨その他,9. Other,เก่ง,あやしい,3.13,様相
+怪しい,あやしい,Ayashii,14,⑦感情・心理,7. Emotional States,เก่ง,あやしい,3.30,心
+怪しい,あやしい,Ayashii,15,③物理・空間,3. Physical/Spatial,เก่ง,あやしい,3.17,空間
+喧しい,やかましい,Yakamashii,1,⑨複合形容詞,9. Compound Adjectives,ดัง,やかましい,3.17,空間
+騒がしい,さわがしい,Sawagashii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,วุ่นวาย,さわがしい,3.13,様相
+騒がしい,さわがしい,Sawagashii,2,⑨その他,9. Other,น่ารำคาญ,さわがしい,3.13,様相
+騒がしい,さわがしい,Sawagashii,3,⑨その他,9. Other,น่ารำคาญ,さわがしい,3.13,様相
+騒がしい,さわがしい,Sawagashii,4,⑨その他,9. Other,น่ารำคาญ,さわがしい,3.13,様相
+清々しい,すがすがしい,Sugasugashii,1,⑦感情・心理,7. Emotional States,สดชื่น,すがすがしい,3.30,心
+清々しい,すがすがしい,Sugasugashii,2,⑨その他,9. Other,สะอาดใจ,すがすがしい,3.13,様相
+清々しい,すがすがしい,Sugasugashii,3,⑨その他,9. Other,สะอาดใจ,すがすがしい,3.13,様相
+清い,きよい,Kiyoi,1,①色彩・外見,1. Color/Appearance,บริสุทธิ์,きよい,3.13,様相
+清い,きよい,Kiyoi,2,⑨その他,9. Other,สะอาด,きよい,3.13,様相
+清い,きよい,Kiyoi,3,⑨その他,9. Other,สะอาด,きよい,3.13,様相
+清い,きよい,Kiyoi,4,⑨その他,9. Other,สะอาด,きよい,3.13,様相
+清い,きよい,Kiyoi,5,③物理・空間,3. Physical/Spatial,สะอาด,きよい,3.17,空間
+尊い,とうとい,Toutoi,1,⑨複合形容詞,9. Compound Adjectives,มีค่า,とうとい,3.17,空間
+尊い,とうとい,Toutoi,2,④時間・程度・量,4. Time/Degree/Quantity,ศักดิ์สิทธิ์,とうとい,3.19,量
+心地よい,ここちよい,Kokochiyoi,1,⑨複合形容詞,9. Compound Adjectives,สบาย,ここちよい,3.17,空間
+狡い,ずるい,Zurui,1,⑧性格・人間関係,8. Character/Relationship,ฉ้อฉล,ずるい,3.34,人間活動
+狡い,ずるい,Zurui,2,⑨その他,9. Other,เจ้าเล่ห์,ずるい,3.13,様相
+疎い,うとい,Utoi,1,③物理・空間,3. Physical/Spatial,ไม่คุ้น,うとい,3.17,空間
+疎い,うとい,Utoi,2,⑨その他,9. Other,ห่างเหิน,うとい,3.13,様相
+疎い,うとい,Utoi,3,⑨その他,9. Other,ห่างเหิน,うとい,3.13,様相
+疎い,うとい,Utoi,4,⑨その他,9. Other,ห่างเหิน,うとい,3.13,様相
+疎い,うとい,Utoi,5,③物理・空間,3. Physical/Spatial,ห่างเหิน,うとい,3.17,空間
+疎い,うとい,Utoi,6,⑨その他,9. Other,ห่างเหิน,うとい,3.13,様相
+麗しい,うるわしい,Uruwashii,1,①色彩・外見,1. Color/Appearance,งดงาม,うるわしい,3.13,様相
+麗しい,うるわしい,Uruwashii,2,⑨その他,9. Other,ดีงาม,うるわしい,3.13,様相
+麗しい,うるわしい,Uruwashii,3,⑨その他,9. Other,ดีงาม,うるわしい,3.13,様相
+麗しい,うるわしい,Uruwashii,4,⑨その他,9. Other,ดีงาม,うるわしい,3.13,様相
+麗しい,うるわしい,Uruwashii,5,①色彩・外見,1. Color/Appearance,ดีงาม,うるわしい,3.13,様相
+麗しい,うるわしい,Uruwashii,6,①色彩・外見,1. Color/Appearance,ดีงาม,うるわしい,3.13,様相
+麗しい,うるわしい,Uruwashii,7,⑨その他,9. Other,ดีงาม,うるわしい,3.13,様相
+麗しい,うるわしい,Uruwashii,8,⑥評価・優劣,6. Evaluation/Quality,ดีงาม,うるわしい,3.10,真偽
+気高い,けだかい,Kedakai,1,⑨複合形容詞,9. Compound Adjectives,สูงศักดิ์,けだかい,3.17,空間
+気高い,けだかい,Kedakai,2,⑨その他,9. Other,สง่างาม,けだかい,3.13,様相
+等しい,ひとしい,Hitoshii,1,④時間・程度・量,4. Time/Degree/Quantity,เท่ากัน,ひとしい,3.19,量
+等しい,ひとしい,Hitoshii,2,④時間・程度・量,4. Time/Degree/Quantity,เท่าเทียม,ひとしい,3.19,量
+瑞々しい,みずみずしい,Mizumizushii,1,①色彩・外見,1. Color/Appearance,สดใหม่,みずみずしい,3.13,様相
+瑞々しい,みずみずしい,Mizumizushii,2,⑨その他,9. Other,สดชื่น,みずみずしい,3.13,様相
+奥深い,おくぶかい,Okubukai,1,③物理・空間,3. Physical/Spatial,ลึกซึ้ง,おくぶかい,3.17,空間
+奥深い,おくぶかい,Okubukai,2,③物理・空間,3. Physical/Spatial,ซับซ้อน,おくぶかい,3.17,空間
+若い,わかい,Wakai,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,อ่อนวัย,わかい,3.13,様相
+若い,わかい,Wakai,2,⑨その他,9. Other,สด,わかい,3.13,様相
+若い,わかい,Wakai,3,⑨その他,9. Other,ยังไม่สุก,わかい,3.13,様相
+若い,わかい,Wakai,4,④時間・程度・量,4. Time/Degree/Quantity,ยังไม่สุก,わかい,3.19,量
+若い,わかい,Wakai,5,④時間・程度・量,4. Time/Degree/Quantity,ยังไม่สุก,わかい,3.19,量
+怖い,こわい,Kowai,1,⑩難易・危険・状態,10. Difficulty/Risk/State,กลัว,こわい,3.13,様相
+怖い,こわい,Kowai,2,⑥評価・優劣,6. Evaluation/Quality,น่ากลัว,こわい,3.10,真偽
+怖い,こわい,Kowai,3,⑨その他,9. Other,น่ากลัว,こわい,3.13,様相
+珍しい,めずらしい,Mezurashii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,หายาก,めずらしい,3.13,様相
+珍しい,めずらしい,Mezurashii,2,⑨その他,9. Other,แปลก,めずらしい,3.13,様相
+珍しい,めずらしい,Mezurashii,3,⑨その他,9. Other,น่าสนใจ,めずらしい,3.13,様相
+珍しい,めずらしい,Mezurashii,4,⑨その他,9. Other,น่าสนใจ,めずらしい,3.13,様相
+珍しい,めずらしい,Mezurashii,5,⑨その他,9. Other,น่าสนใจ,めずらしい,3.13,様相
+多い,おおい,Ooi,1,④時間・程度・量,4. Time/Degree/Quantity,มาก,おおい,3.19,量
+多い,おおい,Ooi,2,⑨その他,9. Other,หลายมาก,おおい,3.13,様相
+多い,おおい,Ooi,3,④時間・程度・量,4. Time/Degree/Quantity,หลายมาก,おおい,3.19,量
+少ない,すくない,Sukunai,1,③物理・空間,3. Physical/Spatial,น้อย,すくない,3.17,空間
+深い,ふかい,Fukai,1,③物理・空間,3. Physical/Spatial,ลึก,ふかい,3.17,空間
+深い,ふかい,Fukai,2,③物理・空間,3. Physical/Spatial,ลึกซึ้ง,ふかい,3.17,空間
+深い,ふかい,Fukai,3,⑨その他,9. Other,เข้มข้น,ふかい,3.13,様相
+深い,ふかい,Fukai,4,④時間・程度・量,4. Time/Degree/Quantity,เข้มข้น,ふかい,3.19,量
+深い,ふかい,Fukai,5,⑨その他,9. Other,เข้มข้น,ふかい,3.13,様相
+深い,ふかい,Fukai,6,⑨その他,9. Other,เข้มข้น,ふかい,3.13,様相
+深い,ふかい,Fukai,7,⑦感情・心理,7. Emotional States,เข้มข้น,ふかい,3.30,心
+深い,ふかい,Fukai,8,⑨その他,9. Other,เข้มข้น,ふかい,3.13,様相
+深い,ふかい,Fukai,9,③物理・空間,3. Physical/Spatial,เข้มข้น,ふかい,3.17,空間
+深い,ふかい,Fukai,10,⑨その他,9. Other,เข้มข้น,ふかい,3.13,様相
+深い,ふかい,Fukai,11,⑨その他,9. Other,เข้มข้น,ふかい,3.13,様相
+深い,ふかい,Fukai,12,④時間・程度・量,4. Time/Degree/Quantity,เข้มข้น,ふかい,3.19,量
+深い,ふかい,Fukai,13,⑨その他,9. Other,เข้มข้น,ふかい,3.13,様相
+深い,ふかい,Fukai,14,③物理・空間,3. Physical/Spatial,เข้มข้น,ふかい,3.17,空間
+浅い,あさい,Asai,1,③物理・空間,3. Physical/Spatial,ตื้น,あさい,3.17,空間
+浅い,あさい,Asai,2,⑨その他,9. Other,ตื้นเขิน,あさい,3.13,様相
+浅い,あさい,Asai,3,③物理・空間,3. Physical/Spatial,ตื้นเขิน,あさい,3.17,空間
+浅い,あさい,Asai,4,⑨その他,9. Other,ตื้นเขิน,あさい,3.13,様相
+浅い,あさい,Asai,5,③物理・空間,3. Physical/Spatial,ตื้นเขิน,あさい,3.17,空間
+浅い,あさい,Asai,6,③物理・空間,3. Physical/Spatial,ตื้นเขิน,あさい,3.17,空間
+浅い,あさい,Asai,7,⑦感情・心理,7. Emotional States,ตื้นเขิน,あさい,3.30,心
+丸い,まるい,Marui,1,③物理・空間,3. Physical/Spatial,กลม,まるい,3.17,空間
+丸い,まるい,Marui,2,③物理・空間,3. Physical/Spatial,กลมเกลียง,まるい,3.17,空間
+丸い,まるい,Marui,3,③物理・空間,3. Physical/Spatial,กลมเกลียง,まるい,3.17,空間
+丸い,まるい,Marui,4,⑨その他,9. Other,กลมเกลียง,まるい,3.13,様相
+丸い,まるい,Marui,5,⑨その他,9. Other,กลมเกลียง,まるい,3.13,様相
+痛い,いたい,Itai,1,⑦感情・心理,7. Emotional States,เจ็บปวด,いたい,3.30,心
+痛い,いたい,Itai,2,⑦感情・心理,7. Emotional States,น่าอาย,いたい,3.30,心
+痛い,いたい,Itai,3,⑨その他,9. Other,แย่,いたい,3.13,様相
+痛い,いたい,Itai,4,⑥評価・優劣,6. Evaluation/Quality,แย่,いたい,3.10,真偽
+痛い,いたい,Itai,5,③物理・空間,3. Physical/Spatial,แย่,いたい,3.17,空間
+眠い,ねむい,Nemui,1,③物理・空間,3. Physical/Spatial,ง่วง,ねむい,3.17,空間
+苦しい,くるしい,Kurushii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,ทุกข์ทรมาน,くるしい,3.13,様相
+苦しい,くるしい,Kurushii,2,⑨その他,9. Other,ยากลำบาก,くるしい,3.13,様相
+苦しい,くるしい,Kurushii,3,⑨その他,9. Other,ยากลำบาก,くるしい,3.13,様相
+苦しい,くるしい,Kurushii,4,⑨その他,9. Other,ยากลำบาก,くるしい,3.13,様相
+苦しい,くるしい,Kurushii,5,③物理・空間,3. Physical/Spatial,ยากลำบาก,くるしい,3.17,空間
+苦しい,くるしい,Kurushii,6,⑨その他,9. Other,ยากลำบาก,くるしい,3.13,様相
+苦しい,くるしい,Kurushii,7,⑨その他,9. Other,ยากลำบาก,くるしい,3.13,様相
+まずい,まずい,Mazui,1,⑥評価・優劣,6. Evaluation/Quality,ไม่อร่อย,まずい,3.10,真偽
+まずい,まずい,Mazui,2,⑥評価・優劣,6. Evaluation/Quality,ไม่ดี,まずい,3.10,真偽
+まずい,まずい,Mazui,3,⑥評価・優劣,6. Evaluation/Quality,ยุ่งยาก,まずい,3.10,真偽
+まずい,まずい,Mazui,4,①色彩・外見,1. Color/Appearance,ยุ่งยาก,まずい,3.13,様相
+臭い,くさい,Kusai,1,②感覚・知覚,2. Sensation/Perception,เหม็น,くさい,3.51,物質
+臭い,くさい,Kusai,2,⑥評価・優劣,6. Evaluation/Quality,น่าสงสัย,くさい,3.10,真偽
+臭い,くさい,Kusai,3,⑨その他,9. Other,น่าสงสัย,くさい,3.13,様相
+臭い,くさい,Kusai,4,②感覚・知覚,2. Sensation/Perception,น่าสงสัย,くさい,3.51,物質
+臭い,くさい,Kusai,5,⑨その他,9. Other,น่าสงสัย,くさい,3.13,様相
+臭い,くさい,Kusai,6,③物理・空間,3. Physical/Spatial,น่าสงสัย,くさい,3.17,空間
+うるさい,うるさい,Urusai,1,⑩難易・危険・状態,10. Difficulty/Risk/State,ดัง,うるさい,3.13,様相
+うるさい,うるさい,Urusai,2,⑨その他,9. Other,น่ารำคาญ,うるさい,3.13,様相
+うるさい,うるさい,Urusai,3,⑨その他,9. Other,จุกจิก,うるさい,3.13,様相
+うるさい,うるさい,Urusai,4,③物理・空間,3. Physical/Spatial,จุกจิก,うるさい,3.17,空間
+ひどい,ひどい,Hidoi,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,รุนแรง,ひどい,3.13,様相
+ひどい,ひどい,Hidoi,2,⑨その他,9. Other,เลว,ひどい,3.13,様相
+ひどい,ひどい,Hidoi,3,④時間・程度・量,4. Time/Degree/Quantity,มากเกินไป,ひどい,3.19,量
+悔しい,くやしい,Kuyashii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,เสียใจ,くやしい,3.13,様相
+悔しい,くやしい,Kuyashii,2,⑨その他,9. Other,แค้น,くやしい,3.13,様相
+羨ましい,うらやましい,Urayamashii,1,⑨複合形容詞,9. Compound Adjectives,อิจฉา,うらやましい,3.17,空間
+切ない,せつない,Setsunai,1,⑦感情・心理,7. Emotional States,เจ็บปวดหัวใจ,せつない,3.30,心
+切ない,せつない,Setsunai,2,⑨その他,9. Other,ปวดร้าว,せつない,3.13,様相
+切ない,せつない,Setsunai,3,⑦感情・心理,7. Emotional States,ปวดร้าว,せつない,3.30,心
+切ない,せつない,Setsunai,4,⑨その他,9. Other,ปวดร้าว,せつない,3.13,様相
+切ない,せつない,Setsunai,5,⑦感情・心理,7. Emotional States,ปวดร้าว,せつない,3.30,心
+空しい,むなしい,Munashii,1,⑨複合形容詞,9. Compound Adjectives,ว่างเปล่า,むなしい,3.17,空間
+空しい,むなしい,Munashii,2,⑨その他,9. Other,ไร้ผล,むなしい,3.13,様相
+空しい,むなしい,Munashii,3,⑨その他,9. Other,ไร้ผล,むなしい,3.13,様相
+空しい,むなしい,Munashii,4,⑥評価・優劣,6. Evaluation/Quality,ไร้ผล,むなしい,3.10,真偽
+空しい,むなしい,Munashii,5,⑦感情・心理,7. Emotional States,ไร้ผล,むなしい,3.30,心
+儚い,はかない,Hakanai,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,ชั่วคราว,はかない,3.13,様相
+儚い,はかない,Hakanai,2,⑨その他,9. Other,ไม่ยั่งยืน,はかない,3.13,様相
+儚い,はかない,Hakanai,3,⑨その他,9. Other,ไม่ยั่งยืน,はかない,3.13,様相
+儚い,はかない,Hakanai,4,⑨その他,9. Other,ไม่ยั่งยืน,はかない,3.13,様相
+儚い,はかない,Hakanai,5,⑨その他,9. Other,ไม่ยั่งยืน,はかない,3.13,様相
+儚い,はかない,Hakanai,6,⑥評価・優劣,6. Evaluation/Quality,ไม่ยั่งยืน,はかない,3.10,真偽
+情けない,なさけない,Nasakenai,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,น่าสงสาร,なさけない,3.13,様相
+情けない,なさけない,Nasakenai,2,⑨その他,9. Other,น่าเศร้า,なさけない,3.13,様相
+情けない,なさけない,Nasakenai,3,⑨その他,9. Other,หมดหวัง,なさけない,3.13,様相
+情けない,なさけない,Nasakenai,4,⑨その他,9. Other,หมดหวัง,なさけない,3.13,様相
+情けない,なさけない,Nasakenai,5,⑨その他,9. Other,หมดหวัง,なさけない,3.13,様相
+腹立たしい,はらだたしい,Haradatashii,1,⑨複合形容詞,9. Compound Adjectives,น่าโกรธ,はらだたしい,3.17,空間
+気まずい,きまずい,Kimazui,1,⑨複合形容詞,9. Compound Adjectives,เคอะเขิน,きまずい,3.17,空間
+ありがたい,ありがたい,Arigatai,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,ขอบคุณ,ありがたい,3.13,様相
+ありがたい,ありがたい,Arigatai,2,⑨その他,9. Other,มีค่า,ありがたい,3.13,様相
+ありがたい,ありがたい,Arigatai,3,⑥評価・優劣,6. Evaluation/Quality,มีค่า,ありがたい,3.10,真偽
+ありがたい,ありがたい,Arigatai,4,⑨その他,9. Other,มีค่า,ありがたい,3.13,様相
+ありがたい,ありがたい,Arigatai,5,⑥評価・優劣,6. Evaluation/Quality,มีค่า,ありがたい,3.10,真偽
+ありがたい,ありがたい,Arigatai,6,⑨その他,9. Other,มีค่า,ありがたい,3.13,様相
+頼もしい,たのもしい,Tanomoshii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,น่าไว้ใจ,たのもしい,3.13,様相
+頼もしい,たのもしい,Tanomoshii,2,⑨その他,9. Other,มั่นใจ,たのもしい,3.13,様相
+頼もしい,たのもしい,Tanomoshii,3,⑨その他,9. Other,มั่นใจ,たのもしい,3.13,様相
+微笑ましい,ほほえましい,Hohoemashii,1,⑨複合形容詞,9. Compound Adjectives,น่าประทับใจ,ほほえましい,3.17,空間
+偉い,えらい,Erai,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,ยิ่งใหญ่,えらい,3.13,様相
+偉い,えらい,Erai,2,③物理・空間,3. Physical/Spatial,ดีมาก,えらい,3.17,空間
+偉い,えらい,Erai,3,③物理・空間,3. Physical/Spatial,ดีมาก,えらい,3.17,空間
+偉い,えらい,Erai,4,④時間・程度・量,4. Time/Degree/Quantity,ดีมาก,えらい,3.19,量
+偉い,えらい,Erai,5,⑦感情・心理,7. Emotional States,ดีมาก,えらい,3.30,心
+賢い,かしこい,Kashikoi,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,ฉลาด,かしこい,3.13,様相
+賢い,かしこい,Kashikoi,2,⑨その他,9. Other,ฉลาด,かしこい,3.13,様相
+賢い,かしこい,Kashikoi,3,⑦感情・心理,7. Emotional States,ฉลาด,かしこい,3.30,心
+賢い,かしこい,Kashikoi,4,④時間・程度・量,4. Time/Degree/Quantity,ฉลาด,かしこい,3.19,量
+賢い,かしこい,Kashikoi,5,④時間・程度・量,4. Time/Degree/Quantity,ฉลาด,かしこい,3.19,量
+賢い,かしこい,Kashikoi,6,⑥評価・優劣,6. Evaluation/Quality,ฉลาด,かしこい,3.10,真偽
+賢い,かしこい,Kashikoi,7,⑨その他,9. Other,ฉลาด,かしこい,3.13,様相
+賢い,かしこい,Kashikoi,8,③物理・空間,3. Physical/Spatial,ฉลาด,かしこい,3.17,空間
+大人しい,おとなしい,Otonashii,1,⑧性格・人間関係,8. Character/Relationship,เงียบสงบ,おとなしい,3.34,人間活動
+大人しい,おとなしい,Otonashii,2,⑥評価・優劣,6. Evaluation/Quality,ว่านอนสอนง่าย,おとなしい,3.10,真偽
+大人しい,おとなしい,Otonashii,3,⑨その他,9. Other,ว่านอนสอนง่าย,おとなしい,3.13,様相
+大人しい,おとなしい,Otonashii,4,⑨その他,9. Other,ว่านอนสอนง่าย,おとなしい,3.13,様相
+大人しい,おとなしい,Otonashii,5,⑨その他,9. Other,ว่านอนสอนง่าย,おとなしい,3.13,様相
+しつこい,しつこい,Shitsukoi,1,③物理・空間,3. Physical/Spatial,ยืนกราน,しつこい,3.17,空間
+しつこい,しつこい,Shitsukoi,2,②感覚・知覚,2. Sensation/Perception,เหนียวแน่น,しつこい,3.51,物質
+厚かましい,あつかましい,Atsukamashii,1,⑨複合形容詞,9. Compound Adjectives,หน้าด้าน,あつかましい,3.17,空間
+いじらしい,いじらしい,Ijiirashii,1,⑨複合形容詞,9. Compound Adjectives,น่าสงสาร,いじらしい,3.17,空間
+ずるい,ずるい,Zurui,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,ฉ้อฉล,ずるい,3.13,様相
+ずるい,ずるい,Zurui,2,⑨その他,9. Other,เจ้าเล่ห์,ずるい,3.13,様相
+親しい,したしい,Shitashii,1,⑦感情・心理,7. Emotional States,คุ้นเคย,したしい,3.30,心
+親しい,したしい,Shitashii,2,⑨その他,9. Other,สนิทสนม,したしい,3.13,様相
+親しい,したしい,Shitashii,3,③物理・空間,3. Physical/Spatial,สนิทสนม,したしい,3.17,空間
+親しい,したしい,Shitashii,4,③物理・空間,3. Physical/Spatial,สนิทสนม,したしい,3.17,空間
+頼りない,たよりない,Tayorinai,1,⑨複合形容詞,9. Compound Adjectives,ไม่น่าไว้ใจ,たよりない,3.17,空間
+根強い,ねづよい,Nezuyoi,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,แน่วแน่,ねづよい,3.13,様相
+根強い,ねづよい,Nezuyoi,2,③物理・空間,3. Physical/Spatial,ฝังรากลึก,ねづよい,3.17,空間
+根強い,ねづよい,Nezuyoi,3,⑨その他,9. Other,ฝังรากลึก,ねづよい,3.13,様相
+心細い,こころぼそい,Kokorobosoi,1,⑨複合形容詞,9. Compound Adjectives,เปราะบาง,こころぼそい,3.17,空間
+心強い,こころづよい,Kokorodzuyoi,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,มั่นใจ,こころづよい,3.13,様相
+心強い,こころづよい,Kokorodzuyoi,2,⑦感情・心理,7. Emotional States,ให้กำลังใจ,こころづよい,3.30,心
+心強い,こころづよい,Kokorodzuyoi,3,⑨その他,9. Other,ให้กำลังใจ,こころづよい,3.13,様相
+細かい,こまかい,Komakai,1,③物理・空間,3. Physical/Spatial,ละเอียด,こまかい,3.17,空間
+細かい,こまかい,Komakai,2,⑨その他,9. Other,พิถีพิถัน,こまかい,3.13,様相
+細かい,こまかい,Komakai,3,⑨その他,9. Other,พิถีพิถัน,こまかい,3.13,様相
+細かい,こまかい,Komakai,4,⑨その他,9. Other,พิถีพิถัน,こまかい,3.13,様相
+細かい,こまかい,Komakai,5,⑨その他,9. Other,พิถีพิถัน,こまかい,3.13,様相
+細かい,こまかい,Komakai,6,③物理・空間,3. Physical/Spatial,พิถีพิถัน,こまかい,3.17,空間
+細かい,こまかい,Komakai,7,③物理・空間,3. Physical/Spatial,พิถีพิถัน,こまかい,3.17,空間
+細かい,こまかい,Komakai,8,⑨その他,9. Other,พิถีพิถัน,こまかい,3.13,様相
+詳しい,くわしい,Kuwashii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,รู้ดี,くわしい,3.13,様相
+詳しい,くわしい,Kuwashii,2,⑥評価・優劣,6. Evaluation/Quality,ละเอียด,くわしい,3.10,真偽
+おかしい,おかしい,Okashii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,ตลก,おかしい,3.13,様相
+おかしい,おかしい,Okashii,2,⑨その他,9. Other,แปลก,おかしい,3.13,様相
+おかしい,おかしい,Okashii,3,⑨その他,9. Other,ไม่ถูกต้อง,おかしい,3.13,様相
+おかしい,おかしい,Okashii,4,③物理・空間,3. Physical/Spatial,ไม่ถูกต้อง,おかしい,3.17,空間
+おかしい,おかしい,Okashii,5,⑨その他,9. Other,ไม่ถูกต้อง,おかしい,3.13,様相
+おかしい,おかしい,Okashii,6,⑦感情・心理,7. Emotional States,ไม่ถูกต้อง,おかしい,3.30,心
+おかしい,おかしい,Okashii,7,⑥評価・優劣,6. Evaluation/Quality,ไม่ถูกต้อง,おかしい,3.10,真偽
+相応しい,ふさわしい,Fusawashii,1,⑨複合形容詞,9. Compound Adjectives,เหมาะสม,ふさわしい,3.17,空間
+望ましい,のぞましい,Nozomashii,1,⑨複合形容詞,9. Compound Adjectives,พึงปรารถนา,のぞましい,3.17,空間
+好ましい,このましい,Konomashii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,น่าพอใจ,このましい,3.13,様相
+好ましい,このましい,Konomashii,2,⑥評価・優劣,6. Evaluation/Quality,ชอบ,このましい,3.10,真偽
+好ましい,このましい,Konomashii,3,⑨その他,9. Other,ชอบ,このましい,3.13,様相
+好ましい,このましい,Konomashii,4,⑨その他,9. Other,ชอบ,このましい,3.13,様相
+好ましい,このましい,Konomashii,5,⑨その他,9. Other,ชอบ,このましい,3.13,様相
+疑わしい,うたがわしい,Utagawashii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,น่าสงสัย,うたがわしい,3.13,様相
+疑わしい,うたがわしい,Utagawashii,2,⑦感情・心理,7. Emotional States,น่าสงสัย,うたがわしい,3.30,心
+疑わしい,うたがわしい,Utagawashii,3,⑨その他,9. Other,น่าสงสัย,うたがわしい,3.13,様相
+申し訳ない,もうしわけない,Moushiwakenai,1,⑨複合形容詞,9. Compound Adjectives,ขอโทษ,もうしわけない,3.17,空間
+荒い,あらい,Arai,1,⑩難易・危険・状態,10. Difficulty/Risk/State,หยาบ,あらい,3.13,様相
+荒い,あらい,Arai,2,⑨その他,9. Other,รุนแรง,あらい,3.13,様相
+荒い,あらい,Arai,3,⑨その他,9. Other,รุนแรง,あらい,3.13,様相
+荒い,あらい,Arai,4,⑨その他,9. Other,รุนแรง,あらい,3.13,様相
+緩い,ゆるい,Yurui,1,⑥評価・優劣,6. Evaluation/Quality,หลวม,ゆるい,3.10,真偽
+緩い,ゆるい,Yurui,2,⑨その他,9. Other,ไม่เข้มงวด,ゆるい,3.13,様相
+著しい,いちじるしい,Ichijirushii,1,⑨複合形容詞,9. Compound Adjectives,โดดเด่น,いちじるしい,3.17,空間
+甚だしい,はなはだしい,Hanahadadashii,1,⑨複合形容詞,9. Compound Adjectives,รุนแรงมาก,はなはだしい,3.17,空間
+目覚ましい,めざましい,Mezamashii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,น่าทึ่ง,めざましい,3.13,様相
+目覚ましい,めざましい,Mezamashii,2,⑨その他,9. Other,ตื่นตาตื่นใจ,めざましい,3.13,様相
+潔い,いさぎよい,Isagiyoi,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,สะอาดบริสุทธิ์,いさぎよい,3.13,様相
+潔い,いさぎよい,Isagiyoi,2,①色彩・外見,1. Color/Appearance,กล้าหาญ,いさぎよい,3.13,様相
+潔い,いさぎよい,Isagiyoi,3,⑥評価・優劣,6. Evaluation/Quality,กล้าหาญ,いさぎよい,3.10,真偽
+潔い,いさぎよい,Isagiyoi,4,①色彩・外見,1. Color/Appearance,กล้าหาญ,いさぎよい,3.13,様相
+煩わしい,わずらわしい,Wazurawashii,1,⑨複合形容詞,9. Compound Adjectives,น่ารำคาญ,わずらわしい,3.17,空間
+煩わしい,わずらわしい,Wazurawashii,2,⑨その他,9. Other,ยุ่งยาก,わずらわしい,3.13,様相
+煩わしい,わずらわしい,Wazurawashii,3,⑨その他,9. Other,ยุ่งยาก,わずらわしい,3.13,様相
+煩わしい,わずらわしい,Wazurawashii,4,⑥評価・優劣,6. Evaluation/Quality,ยุ่งยาก,わずらわしい,3.10,真偽
+初々しい,ういういしい,Uiuishii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,ดูสดใหม่,ういういしい,3.13,様相
+初々しい,ういういしい,Uiuishii,2,⑦感情・心理,7. Emotional States,บริสุทธิ์,ういういしい,3.30,心
+淡い,あわい,Awai,1,②感覚・知覚,2. Sensation/Perception,จาง,あわい,3.51,物質
+淡い,あわい,Awai,2,③物理・空間,3. Physical/Spatial,อ่อน,あわい,3.17,空間
+淡い,あわい,Awai,3,③物理・空間,3. Physical/Spatial,เลือนราง,あわい,3.17,空間
+淡い,あわい,Awai,4,⑧性格・人間関係,8. Character/Relationship,เลือนราง,あわい,3.34,人間活動
+つらい,つらい,Tsurai,1,②感覚・知覚,2. Sensation/Perception,ลำบาก,つらい,3.51,物質
+痒い,かゆい,Kayui,1,②感覚・知覚,2. Sensation/Perception,คัน,かゆい,3.51,物質
+幅広い,はばひろい,Habahiroi,1,③物理・空間,3. Physical/Spatial,กว้าง,はばひろい,3.17,空間
+幅広い,はばひろい,Habahiroi,2,③物理・空間,3. Physical/Spatial,หลากหลาย,はばひろい,3.17,空間
+惨い,むごい,Mugoi,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,โหดร้าย,むごい,3.13,様相
+惨い,むごい,Mugoi,2,⑨その他,9. Other,ทารุณ,むごい,3.13,様相
+惨い,むごい,Mugoi,3,④時間・程度・量,4. Time/Degree/Quantity,ทารุณ,むごい,3.19,量
+口惜しい,くちおしい,Kuchiooshii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,เสียใจ,くちおしい,3.13,様相
+口惜しい,くちおしい,Kuchiooshii,2,⑨その他,9. Other,แค้น,くちおしい,3.13,様相
+口惜しい,くちおしい,Kuchiooshii,3,⑨その他,9. Other,แค้น,くちおしい,3.13,様相
+快い,こころよい,Kokoroyoi,1,⑦感情・心理,7. Emotional States,สบาย,こころよい,3.30,心
+快い,こころよい,Kokoroyoi,2,⑦感情・心理,7. Emotional States,น่าพอใจ,こころよい,3.30,心
+快い,こころよい,Kokoroyoi,3,⑥評価・優劣,6. Evaluation/Quality,น่าพอใจ,こころよい,3.10,真偽
+快い,こころよい,Kokoroyoi,4,①色彩・外見,1. Color/Appearance,น่าพอใจ,こころよい,3.13,様相
+際どい,きわどい,Kiwadoi,1,⑩難易・危険・状態,10. Difficulty/Risk/State,เฉียด,きわどい,3.13,様相
+際どい,きわどい,Kiwadoi,2,⑨その他,9. Other,เสี่ยง,きわどい,3.13,様相
+際どい,きわどい,Kiwadoi,3,⑨その他,9. Other,เสี่ยง,きわどい,3.13,様相
+むず痒い,むずがゆい,Muzugayui,1,②感覚・知覚,2. Sensation/Perception,คันๆ,むずがゆい,3.51,物質
+恋しい,こいしい,Koishii,1,⑨複合形容詞,9. Compound Adjectives,คิดถึงรัก,こいしい,3.17,空間
+物悲しい,ものがなしい,Monoganashii,1,⑨複合形容詞,9. Compound Adjectives,เศร้าโศก,ものがなしい,3.17,空間
+手強い,てごわい,Tegowai,1,⑨複合形容詞,9. Compound Adjectives,เอาใจยาก,てごわい,3.17,空間
+馬鹿らしい,ばからしい,Bakarashii,1,⑨複合形容詞,9. Compound Adjectives,น่าหัวเราะ,ばからしい,3.17,空間
+物凄い,ものすごい,Monosugoi,1,⑦感情・心理,7. Emotional States,น่าสะพรึง,ものすごい,3.30,心
+物凄い,ものすごい,Monosugoi,2,⑨その他,9. Other,มากมาย,ものすごい,3.13,様相
+物凄い,ものすごい,Monosugoi,3,⑨その他,9. Other,มากมาย,ものすごい,3.13,様相
+気難しい,きむずかしい,Kimuzukashii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,เจ้าอารมณ์,きむずかしい,3.13,様相
+気難しい,きむずかしい,Kimuzukashii,2,⑦感情・心理,7. Emotional States,ยากใจ,きむずかしい,3.30,心
+後ろめたい,うしろめたい,Ushirometai,1,⑦感情・心理,7. Emotional States,รู้สึกผิด,うしろめたい,3.30,心
+後ろめたい,うしろめたい,Ushirometai,2,⑦感情・心理,7. Emotional States,ลำบากใจ,うしろめたい,3.30,心
+後ろめたい,うしろめたい,Ushirometai,3,⑨その他,9. Other,ลำบากใจ,うしろめたい,3.13,様相
+甘ったるい,あまったるい,Amattarui,1,②感覚・知覚,2. Sensation/Perception,หวานเกิน,あまったるい,3.51,物質
+甘ったるい,あまったるい,Amattarui,2,⑨その他,9. Other,ออดอ้อน,あまったるい,3.13,様相
+甘ったるい,あまったるい,Amattarui,3,⑨その他,9. Other,ออดอ้อน,あまったるい,3.13,様相
+甘ったるい,あまったるい,Amattarui,4,⑨その他,9. Other,ออดอ้อน,あまったるい,3.13,様相
+度し難い,どしがたい,Doshigatai,1,⑨複合形容詞,9. Compound Adjectives,แก้ไขไม่ได้,どしがたい,3.17,空間
+忌々しい,いまいましい,Imaimashii,1,⑦感情・心理,7. Emotional States,น่าโกรธ,いまいましい,3.30,心
+忌々しい,いまいましい,Imaimashii,2,⑨その他,9. Other,น่าเกลียดชัง,いまいましい,3.13,様相
+忌々しい,いまいましい,Imaimashii,3,⑥評価・優劣,6. Evaluation/Quality,น่าเกลียดชัง,いまいましい,3.10,真偽
+もったいない,もったいない,Mottainai,1,⑦感情・心理,7. Emotional States,น่าเสียดาย,もったいない,3.30,心
+もったいない,もったいない,Mottainai,2,④時間・程度・量,4. Time/Degree/Quantity,ล้ำค่า,もったいない,3.19,量
+もったいない,もったいない,Mottainai,3,⑨その他,9. Other,ล้ำค่า,もったいない,3.13,様相
+もったいない,もったいない,Mottainai,4,⑨その他,9. Other,ล้ำค่า,もったいない,3.13,様相
+乏しい,とぼしい,Toboshii,1,⑨複合形容詞,9. Compound Adjectives,ขาดแคลน,とぼしい,3.17,空間
+嘆かわしい,なげかわしい,Nagekawashii,1,⑨複合形容詞,9. Compound Adjectives,น่าเสียใจ,なげかわしい,3.17,空間
+誇り高い,ほこりたかい,Hokoritakai,1,⑨複合形容詞,9. Compound Adjectives,หยิ่งทะนง,ほこりたかい,3.17,空間
+凛々しい,りりしい,Ririshii,1,⑨複合形容詞,9. Compound Adjectives,องอาจ,りりしい,3.17,空間
+輝かしい,かがやかしい,Kagayakashii,1,④時間・程度・量,4. Time/Degree/Quantity,สุกใส,かがやかしい,3.19,量
+輝かしい,かがやかしい,Kagayakashii,2,①色彩・外見,1. Color/Appearance,รุ่งโรจน์,かがやかしい,3.13,様相
+輝かしい,かがやかしい,Kagayakashii,3,⑦感情・心理,7. Emotional States,รุ่งโรจน์,かがやかしい,3.30,心
+忙しない,せわしない,Sewashinai,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,วุ่นวาย,せわしない,3.13,様相
+忙しない,せわしない,Sewashinai,2,⑨その他,9. Other,รีบร้อน,せわしない,3.13,様相
+つまらない,つまらない,Tsumaranai,1,⑦感情・心理,7. Emotional States,น่าเบื่อ,つまらない,3.30,心
+つまらない,つまらない,Tsumaranai,2,⑨その他,9. Other,ไร้ค่า,つまらない,3.13,様相
+つまらない,つまらない,Tsumaranai,3,⑨その他,9. Other,ไร้ค่า,つまらない,3.13,様相
+つまらない,つまらない,Tsumaranai,4,⑨その他,9. Other,ไร้ค่า,つまらない,3.13,様相
+つまらない,つまらない,Tsumaranai,5,④時間・程度・量,4. Time/Degree/Quantity,ไร้ค่า,つまらない,3.19,量
+軽々しい,かるがるしい,Karugarushii,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,ไม่รอบคอบ,かるがるしい,3.13,様相
+軽々しい,かるがるしい,Karugarushii,2,③物理・空間,3. Physical/Spatial,ดูถูก,かるがるしい,3.17,空間
+喜ばしい,よろこばしい,Yorokobashii,1,⑨複合形容詞,9. Compound Adjectives,น่าดีใจ,よろこばしい,3.17,空間
+根気強い,こんきづよい,Konkizuyoi,1,⑨複合形容詞,9. Compound Adjectives,อดทน,こんきづよい,3.17,空間
+腹黒い,はらぐろい,Haraguroi,1,⑨複合形容詞,9. Compound Adjectives,มีเจตนาร้าย,はらぐろい,3.17,空間
+生っ白い,なまっちろい,Namacchiroi,1,⑨複合形容詞,9. Compound Adjectives,ซีดขาว,なまっちろい,3.17,空間
+力強い,ちからづよい,Chikaraduyoi,1,⑪能力・徳性・評価,11. Ability/Virtue/Evaluation,แข็งแกร่ง,ちからづよい,3.13,様相
+力強い,ちからづよい,Chikaraduyoi,2,⑨その他,9. Other,มีพลัง,ちからづよい,3.13,様相
+名高い,なだかい,Nadakai,1,⑨複合形容詞,9. Compound Adjectives,มีชื่อเสียง,なだかい,3.17,空間
+分かりやすい,わかりやすい,Wakariyasui,1,⑨複合形容詞,9. Compound Adjectives,เข้าใจง่าย,わかりやすい,3.17,空間
+図々しい,ずうずうしい,Zuuzuushii,1,⑨複合形容詞,9. Compound Adjectives,หน้าด้าน,ずうずうしい,3.17,空間
+可愛らしい,かわいらしい,Kawairashii,1,⑨複合形容詞,9. Compound Adjectives,น่ารัก,かわいらしい,3.17,空間
+息苦しい,いきぐるしい,Ikigurushii,1,⑦感情・心理,7. Emotional States,อึดอัด,いきぐるしい,3.30,心
+息苦しい,いきぐるしい,Ikigurushii,2,⑦感情・心理,7. Emotional States,หายใจไม่ออก,いきぐるしい,3.30,心
+騒々しい,そうぞうしい,Souzuoshii,1,②感覚・知覚,2. Sensation/Perception,วุ่นวาย,そうぞうしい,3.51,物質
+騒々しい,そうぞうしい,Souzuoshii,2,⑨その他,9. Other,ดังน่ารำคาญ,そうぞうしい,3.13,様相
+騒々しい,そうぞうしい,Souzuoshii,3,⑨その他,9. Other,ดังน่ารำคาญ,そうぞうしい,3.13,様相
+騒々しい,そうぞうしい,Souzuoshii,4,⑨その他,9. Other,ดังน่ารำคาญ,そうぞうしい,3.13,様相
+騒々しい,そうぞうしい,Souzuoshii,5,⑦感情・心理,7. Emotional States,ดังน่ารำคาญ,そうぞうしい,3.30,心
+悩ましい,なやましい,Nayamashii,1,⑦感情・心理,7. Emotional States,กังวล,なやましい,3.30,心
+悩ましい,なやましい,Nayamashii,2,④時間・程度・量,4. Time/Degree/Quantity,น่าลำบาก,なやましい,3.19,量
+悩ましい,なやましい,Nayamashii,3,⑨その他,9. Other,น่าลำบาก,なやましい,3.13,様相
+悩ましい,なやましい,Nayamashii,4,⑥評価・優劣,6. Evaluation/Quality,น่าลำบาก,なやましい,3.10,真偽
+痛ましい,いたましい,Itamashii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,น่าสงสาร,いたましい,3.13,様相
+痛ましい,いたましい,Itamashii,2,⑨その他,9. Other,น่าเจ็บปวด,いたましい,3.13,様相
+疎ましい,うとましい,Utomashii,1,⑩難易・危険・状態,10. Difficulty/Risk/State,น่ารังเกียจ,うとましい,3.13,様相
+疎ましい,うとましい,Utomashii,2,⑥評価・優劣,6. Evaluation/Quality,ไม่อยากพบ,うとましい,3.10,真偽
+目新しい,めあたらしい,Meatarashii,1,⑨複合形容詞,9. Compound Adjectives,ใหม่แปลก,めあたらしい,3.17,空間
+雄々しい,おおしい,Ooshii,1,⑨複合形容詞,9. Compound Adjectives,กล้าหาญ,おおしい,3.17,空間
+晴れがましい,はれがましい,Haregamashii,1,⑫感情的反応・心理的痛み,12. Emotional Evaluation/Reaction,ภาคภูมิใจ,はれがましい,3.13,様相
+晴れがましい,はれがましい,Haregamashii,2,⑨その他,9. Other,โอ้อวด,はれがましい,3.13,様相
+晴れがましい,はれがましい,Haregamashii,3,⑨その他,9. Other,โอ้อวด,はれがましい,3.13,様相
+猛々しい,たけだけしい,Takedakeshii,1,⑧性格・人間関係,8. Character/Relationship,ดุร้าย,たけだけしい,3.34,人間活動
+猛々しい,たけだけしい,Takedakeshii,2,⑨その他,9. Other,กล้าหาญ,たけだけしい,3.13,様相
+ぎこちない,ぎこちない,Gikochinai,1,⑨複合形容詞,9. Compound Adjectives,เคอะเขิน,ぎこちない,3.17,空間
+慕わしい,したわしい,Shitawashii,1,⑨複合形容詞,9. Compound Adjectives,โหยหา,したわしい,3.17,空間
+面映ゆい,おもはゆい,Omohayui,1,⑨複合形容詞,9. Compound Adjectives,อาย,おもはゆい,3.17,空間
+重苦しい,おもくるしい,Omokurushii,1,⑨複合形容詞,9. Compound Adjectives,อึดอัด,おもくるしい,3.17,空間
+待ち遠しい,まちどおしい,Machidooshii,1,⑨複合形容詞,9. Compound Adjectives,รอคอย,まちどおしい,3.17,空間

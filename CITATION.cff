@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+title: "TCI: Translation Cost Index for Japanese I-Adjectives (Japanese-Thai)"
+message: "If you use this dataset or code, please cite both the software/dataset and the paper."
+type: dataset
+authors:
+  - family-names: Suzuki
+    given-names: Ryoji
+    affiliation: "Faculty of Data Science, Musashino University (MIDS)"
+    orcid: "https://orcid.org/0009-0001-1130-2122"
+  - family-names: Uraki
+    given-names: Asako
+    affiliation: "Faculty of Data Science, Musashino University (MIDS)"
+    orcid: "https://orcid.org/0009-0006-8412-1804"
+  - family-names: Takahashi
+    given-names: Yusuke
+    affiliation: "Faculty of Data Science, Musashino University (MIDS)"
+    orcid: "https://orcid.org/0009-0006-8351-2280"
+  - family-names: Miyabe
+    given-names: Yusuke
+    affiliation: "Faculty of Data Science, Musashino University (MIDS)"
+    orcid: "https://orcid.org/0009-0004-1644-2839"
+  - family-names: Moriya
+    given-names: Shigehiro
+    affiliation: "Faculty of Data Science, Musashino University (MIDS)"
+    orcid: "https://orcid.org/0009-0006-4266-7649"
+version: "1.0.0"
+date-released: "2026-08-14"
+license: CC-BY-4.0
+repository-code: "https://github.com/OWNER/tci-japanese-thai"
+doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - translation cost
+  - semantic dimensionality
+  - polysemy
+  - Japanese i-adjectives
+  - Thai translation
+  - corpus frequency
+  - lexical complexity
+preferred-citation:
+  type: conference-paper
+  title: "Quantitative Identification of Translation-Consideration Words in Japanese I-Adjectives via Semantic Dimensionality: Proposal of the Translation Cost Index (TCI)"
+  year: 2026
+  collection-title: "Proceedings of iCAST-ES"
+  authors:
+    - family-names: Suzuki
+      given-names: Ryoji
+      orcid: "https://orcid.org/0009-0001-1130-2122"
+    - family-names: Uraki
+      given-names: Asako
+    - family-names: Takahashi
+      given-names: Yusuke
+    - family-names: Miyabe
+      given-names: Yusuke
+    - family-names: Moriya
+      given-names: Shigehiro

@@ -1,0 +1,33 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Ryoji Suzuki, Asako Uraki, Yusuke Takahashi,
+                   Yusuke Miyabe, Shigehiro Moriya
+
+The datasets in data/ and the generated files in results/ are licensed under
+the Creative Commons Attribution 4.0 International License.
+
+You are free to:
+  Share  — copy and redistribute the material in any medium or format
+  Adapt  — remix, transform, and build upon the material for any purpose,
+           even commercially
+
+Under the following terms:
+  Attribution — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+--------------------------------------------------------------------------
+THIRD-PARTY MATERIAL — NOT COVERED BY THIS LICENSE
+--------------------------------------------------------------------------
+This repository publishes only DERIVED values (sense counts, sense numbers,
+frequency figures, TCI scores, and Japanese-Thai translation mappings).
+
+  * Sense definition text and example sentences from Sanseido's Super Daijirin
+    are copyright (c) Sanseido Co., Ltd. and are NOT redistributed here.
+  * BCCWJ frequency figures originate from the Balanced Corpus of Contemporary
+    Written Japanese Short Unit Word List v1.1, copyright (c) NINJAL.
+
+Users who need the source definitions must obtain them from the respective
+rights holders.

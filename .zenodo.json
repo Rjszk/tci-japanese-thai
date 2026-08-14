@@ -1,0 +1,25 @@
+{
+  "title": "TCI: Translation Cost Index for Japanese I-Adjectives (Japanese-Thai)",
+  "description": "<p>Dataset and reference implementation for the Translation Cost Index (TCI), defined as TCI(w) = D(w) x log10 F(w), where D is the number of Daijirin sense divisions and F is BCCWJ frequency. Covers 200 high-frequency Japanese i-adjectives and 751 sense-level Japanese-Thai translation mappings, together with code that reproduces every table and statistic in the accompanying iCAST-ES 2026 paper.</p><p>Daijirin definition text and BCCWJ source data are not redistributed; only derived values are published.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "translation cost",
+    "semantic dimensionality",
+    "polysemy",
+    "Japanese i-adjectives",
+    "Thai translation",
+    "corpus frequency",
+    "lexical complexity",
+    "machine translation"
+  ],
+  "creators": [
+    { "name": "Suzuki, Ryoji", "affiliation": "Faculty of Data Science, Musashino University (MIDS)", "orcid": "0009-0001-1130-2122" },
+    { "name": "Uraki, Asako", "affiliation": "Faculty of Data Science, Musashino University (MIDS)", "orcid": "0009-0006-8412-1804" },
+    { "name": "Takahashi, Yusuke", "affiliation": "Faculty of Data Science, Musashino University (MIDS)", "orcid": "0009-0006-8351-2280" },
+    { "name": "Miyabe, Yusuke", "affiliation": "Faculty of Data Science, Musashino University (MIDS)", "orcid": "0009-0004-1644-2839" },
+    { "name": "Moriya, Shigehiro", "affiliation": "Faculty of Data Science, Musashino University (MIDS)", "orcid": "0009-0006-4266-7649" }
+  ]
+}

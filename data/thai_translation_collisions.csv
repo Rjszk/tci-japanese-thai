@@ -1,0 +1,73 @@
+rank,thai_translation,n_japanese_adjectives,japanese_adjectives
+1,รุนแรง,9,Arai; Hageshii; Hidoi; Kibishii; Ookii; Osoroshii; Sugoi; Surudoi; Tsuyoi
+2,กล้าหาญ,4,Isagiyoi; Isamashii; Ooshii; Takedakeshii
+3,น่าสงสัย,4,Ayashii; Kuroi; Kusai; Utagawashii
+4,วุ่นวาย,4,Isogashii; Sawagashii; Sewashinai; Souzuoshii
+5,แปลก,4,Ayashii; Mezurashii; Okashii; Omoshiroi
+6,ช้า,3,Nibui; Omoi; Osoi
+7,ดัง,3,Ookii; Urusai; Yakamashii
+8,ต่ำ,3,Hikui; Iyashii; Kitanai
+9,น่ากลัว,3,Kowai; Osoroshii; Sugoi
+10,น่ารำคาญ,3,Sawagashii; Urusai; Wazurawashii
+11,น่าสงสาร,3,Ijiirashii; Itamashii; Nasakenai
+12,น่าอาย,3,Hazukashii; Itai; Samui
+13,น้อย,3,Chiisai; Sukunai; Yowai
+14,บริสุทธิ์,3,Kiyoi; Shiroi; Uiuishii
+15,ร้อน,3,Akai; Atsui_hot_thing; Atsui_hot_weather
+16,ลำบาก,3,Karai; Shibui; Tsurai
+17,ลึกซึ้ง,3,Atsui_atsu; Fukai; Okubukai
+18,หนา,3,Atsui_atsu; Futoi; Koi
+19,แข็งแกร่ง,3,Chikaraduyoi; Takumashii; Tsuyoi
+20,กว้าง,2,Habahiroi; Hiroi
+21,กว้างขวาง,2,Hiroi; Ookii
+22,คุ้นเคย,2,Akarui; Shitashii
+23,งดงาม,2,Uruwashii; Utsukushii
+24,จาง,2,Awai; Usui
+25,ซับซ้อน,2,Muzukashii; Okubukai
+26,ตลก,2,Okashii; Omoshiroi
+27,ทารุณ,2,Karai; Mugoi
+28,น่าทึ่ง,2,Mezamashii; Sugoi
+29,น่าพอใจ,2,Kokoroyoi; Konomashii
+30,น่าสนใจ,2,Mezurashii; Omoshiroi
+31,น่าสะพรึง,2,Monosugoi; Susamajii
+32,น่าเกลียด,2,Kitanai; Warui
+33,น่าเสียดาย,2,Mottainai; Oshii
+34,น่าโกรธ,2,Haradatashii; Imaimashii
+35,ภาคภูมิใจ,2,Haregamashii; Hokorashii
+36,มั่นใจ,2,Kokorodzuyoi; Tanomoshii
+37,มาก,2,Ooi; Ookii
+38,มากมาย,2,Monosugoi; Obitatadashii
+39,มีค่า,2,Arigatai; Toutoi
+40,มืด,2,Kurai; Kuroi
+41,ยากลำบาก,2,Kibishii; Kurushii
+42,ยุ่งยาก,2,Mazui; Wazurawashii
+43,รัก,2,Itooshii; Utsukushii
+44,รุนแรงมาก,2,Hanahadadashii; Susamajii
+45,ละเอียด,2,Komakai; Kuwashii
+46,ว่างเปล่า,2,Munashii; Shiroi
+47,สด,2,Atarashii; Wakai
+48,สดชื่น,2,Mizumizushii; Sugasugashii
+49,สนุกสนาน,2,Karui; Tanoshii
+50,สบาย,2,Kokochiyoi; Kokoroyoi
+51,สว่าง,2,Akarui; Shiroi
+52,สุกใส,2,Kagayakashii; Mabushii
+53,หน้าด้าน,2,Atsukamashii; Zuuzuushii
+54,ห่างเหิน,2,Tooi; Utoi
+55,อดทน,2,Konkizuyoi; Takumashii
+56,อบอุ่น,2,Atatakai_thing; Atatakai_weather
+57,อาย,2,Hazukashii; Omohayui
+58,อึดอัด,2,Ikigurushii; Omokurushii
+59,อ่อน,2,Awai; Usui
+60,เก่ง,2,Ayashii; Tsuyoi
+61,เข้มข้น,2,Fukai; Koi
+62,เคอะเขิน,2,Gikochinai; Kimazui
+63,เจ็บปวด,2,Itai; Karai
+64,เร็ว,2,Hayai_early; Hayai_fast
+65,เลว,2,Hidoi; Warui
+66,เศร้าโศก,2,Kanashii; Monoganashii
+67,เสียใจ,2,Kuchiooshii; Kuyashii
+68,เหมาะสม,2,Fusawashii; Tadashii
+69,แค้น,2,Kuchiooshii; Kuyashii
+70,ไม่ดี,2,Mazui; Warui
+71,ไม่สำคัญ,2,Chiisai; Karui
+72,ไม่เข้มงวด,2,Amai; Yurui
